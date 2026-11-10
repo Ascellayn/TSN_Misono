@@ -1,3 +1,23 @@
+> [!CAUTION]
+> Misono is currently facing a rough period. I am personally burned out from all of my personal projects and haven't been able to work on Misono since forever *(last update was on the 15th of July, yikes!)*  
+> While it currently still works for the current closed alpha users with just a small amount of broken things, **applications to try out Misono are currently closed to reduce headaches for me**. I'm burned out entirely and need a break.
+>   
+> **It does not help that Discord is also planning to release a completely new client in Rust, which may ONCE AGAIN break entirely Misono like it did in the Flashcord Ceres days, to the point where NOTHING works again.**  
+> While I personally think this isn't going to be actually that big of a deal in the end, there's another elephant in the room: **I don't like Discord at all anymore.** *(and also my account standing is not good lol)*  
+> I've began the process of migrating over to [Matrix](https://matrix.org) using the [Sable](https://sable.moe/) client, and the sheer speed and lack of any monetization BS is so great that I fail to see any point in continuing to use Discord.
+> And well, this causes issues because, why would I make a Discord Theme that I'm not even using because I swapped over to Matrix?
+>   
+> I'm still experimenting with Sable/Matrix, but with how things are looking, Misono will be *partially* abandoned (its code can still be used for Sable since it's also webapp slop as well, which is a good thing honestly since unlike Discord it's not full of bloody bloat)  
+> ***You should be expecting that this repository will renamed into `TSN_Misono-Discord` and be archived, with a new repository for the Sable client at `TSN_Misono-Sable` or as `Adellian_Sable`.***
+
+
+<br>
+
+---
+
+<br>
+
+
 ### NOTICE: Misono is now under Closed Alpha
 Thank you to all the 37 people who have participated in the Misono Server Slam!  
 Misono is too far to be realistically be released publicly in my book, so we've gone and closed off to the public Misono.  
