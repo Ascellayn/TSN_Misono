@@ -39,10 +39,10 @@ async def Account_Delete(Token: str) -> Type.Misono_JSON | dict[str, Any]:
 
 
 @API.put("/API/v1/Account/Telemetry/{Token}", tags=["Account"])
-async def Account_Telemetry(Token: str) -> Type.Misono_JSON | dict[str, Any]:
-	return API_Error(403, "Telemetry is enforced to be enabled during the Closed Alpha to detect Token sharing.");
+async def Account_Telemetry(Token: str, R: fastapi.Request) -> Type.Misono_JSON | dict[str, Any]:
+	#return API_Error(403, "Telemetry is enforced to be enabled during the Closed Alpha to detect Token sharing.");
 
-	JSON: dict[str, Any] = flask.request.json;
+	JSON: dict[str, Any] = await R.json();
 	if ("Toggled" not in JSON.keys()): return API_Error(400, "Toggle Status not specified.");
 	if (type(JSON["Toggled"]) != bool): return API_Error(400, "Toggle Status is invalid.");
 
@@ -53,10 +53,10 @@ async def Account_Telemetry(Token: str) -> Type.Misono_JSON | dict[str, Any]:
 	if (not JSON["Toggled"]): uJSON["Account"]["Telemetry"] = {
       "Active": False,
       "Fetched": 0,
-      "LastFetched": null,
-      "LastConfigured": null,
-      "OS": null,
-      "usesApp": null,
+      "LastFetched": 0,
+      "LastConfigured": 0,
+      "OS": None,
+      "usesApp": True,
       "ipFetched": {},
       "ipConfigured": {}
     };
