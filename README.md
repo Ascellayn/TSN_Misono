@@ -1,31 +1,13 @@
 > [!CAUTION]
-> Misono is currently facing a rough period. I am personally burned out from all of my personal projects and haven't been able to work on Misono since forever *(last update was on the 15th of July, yikes!)*  
-> While it currently still works for the current closed alpha users with just a small amount of broken things, **applications to try out Misono are currently closed to reduce headaches for me**. I'm burned out entirely and need a break.
+> Misono is ***temporarily*** *abandoned*, due to burnout on every single one of my TSN projects and the severe lack of personal time, I've decided to take a major break on working on stuff such as Misono.  
+> The backend system for Misono is now available publicly under the same TSNL 2.1 Strict License.  
 >   
-> **It does not help that Discord is also planning to release a completely new client in Rust, which may ONCE AGAIN break entirely Misono like it did in the Flashcord Ceres days, to the point where NOTHING works again.**  
-> While I personally think this isn't going to be actually that big of a deal in the end, there's another elephant in the room: **I don't like Discord at all anymore.** *(and also my account standing is not good lol)*  
-> I've began the process of migrating over to [Matrix](https://matrix.org) using the [Sable](https://sable.moe/) client, and the sheer speed and lack of any monetization BS is so great that I fail to see any point in continuing to use Discord.
-> And well, this causes issues because, why would I make a Discord Theme that I'm not even using because I swapped over to Matrix?
+> This repository will now also later host both the Discord version of Misono and the eventual version for [Sable](https://sable.moe/) ([Matrix](https://matrix.org) Client) as I am personally working on giving up on using Discord entirely as I prefer having control of my data.  
+> To add insult to injury Discord is rewriting their entire client, and Misono might not work all as a result, and I don't wanna waste time working on something that might be entirely dead a day later.
 >   
-> I'm still experimenting with Sable/Matrix, but with how things are looking, Misono will be *partially* abandoned (its code can still be used for Sable since it's also webapp slop as well, which is a good thing honestly since unlike Discord it's not full of bloody bloat)  
-> ***You should be expecting that this repository will renamed into `TSN_Misono-Discord` and be archived, with a new repository for the Sable client at `TSN_Misono-Sable` or as `Adellian_Sable`.***
-
-
-<br>
+> Misono for Discord is now available to register to freely at https://misono.sirio-network.com, but **I will not accept ANY bug reports nor will provide support for a long while**. Use it at your own risk.
 
 ---
-
-<br>
-
-
-### NOTICE: Misono is now under Closed Alpha
-Thank you to all the 37 people who have participated in the Misono Server Slam!  
-Misono is too far to be realistically be released publicly in my book, so we've gone and closed off to the public Misono.  
-You may ask to be part of the Misono Closed Alpha by requesting so in the [TSN Discord](https://sirio-network.com/discord).  
-*Discord Account created in 2020 (or older), (__in 2022 or older starting July 14th__) required to prevent abuse.*  
-*Alternatively you may become a supporter on [Ko-Fi](https://ko-fi.com/ascellayn), more details in the [__Support Misono__](https://github.com/Ascellayn/TSN_Misono#supporting-misonos-development) section*, 
-
-***Misono's public release date is planned for mid/late 2027***
 
 <br>
 
@@ -176,5 +158,4 @@ Do expect this project to randomly have no updates for a few weeks or even month
 
 
 
-###### [Misono (CSS) © Ascellayn / The Sirio Network (2026) - TSN License 2.1 Strict](./LICENSE.md)
-###### Misono (Worshipper) © Ascellayn / The Sirio Network (2026) - All Rights Reserved
+###### [Misono © Ascellayn / The Sirio Network (2026) - TSN License 2.1 Strict](./LICENSE.md)
