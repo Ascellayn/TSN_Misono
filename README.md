@@ -133,17 +133,6 @@ Don't have money? That's fine too, the best thing you can do is spread the word 
 
 
 ## Random Notices
-### OPEN SOURCE CONCERNS
-Misono is currently under a **source-available** license (for the theme itself, so its CSS) and its Server (also known as the Misono "Worshipper" Server) is currently closed source.  
-When Misono achieves the same level of popularity as what Flashcord once was, **Misono will be under an open source license and its server be rendered public**.  
-This is solely to have a proper user base, testing and refining Misono (especially its server), before it's ready for everyone else to modify and use.
-
-
-
-<br>
-
-
-
 ### MISONO IS FAR FROM FINISHED. LIKE REALLY FAR AWAY. LIKE 79 SOLAR SYSTEMS FAR AWA-
 Flashcord is big. Like really big. Flashcord's life lasted well over two years **and it NEVER got out of beta**. Lower your expectations, Misono isn't finished in the slightest and will for a very long time, always be merely a shadow of what Flashcord was.  
 Misono's much more modular and cleaner codebase could however still allow it to maybe get finished FAR faster to Flashcord, but I'm now a college student so time isn't really something I have anymore.  
