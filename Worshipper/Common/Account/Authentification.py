@@ -7,7 +7,7 @@ def Register():
 	UUID: str = str(uuid.uuid4());
 	P: str = f"Data/Users/{UUID}.json";
 
-	Defaults: list[str] = cast(list[str], File.JSON_Read(f"../Misono_CSS/Eleison/Defaults.json"));
+	Defaults: list[str] = cast(list[str], File.JSON_Read(f"../Discord/Eleison/Defaults.json"));
 	cJSON: Type.Worshipper_Config = cast(Type.Worshipper_Config, File.JSON_Read("Config.json"));
 
 	File.Path_Require(P);

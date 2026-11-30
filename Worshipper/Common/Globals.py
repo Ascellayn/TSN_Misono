@@ -81,8 +81,8 @@ if (GITHUB_TOKEN == ""): Log.Critical(f"Environnement Variable \"GITHUB_TOKEN\" 
 
 def CSS_Common(Type: str, Title: str, Message: str) -> fastapi.responses.PlainTextResponse:
 	return fastapi.responses.PlainTextResponse(
-		cast(str, File.Read("../Misono_CSS/Error/Common.css")) +
-		cast(str, File.Read(f"../Misono_CSS/Error/{Type}.css")).replace("${TITLE}", Title).replace("${MESSAGE}", Message)
+		cast(str, File.Read("../Discord/Error/Common.css")) +
+		cast(str, File.Read(f"../Discord/Error/{Type}.css")).replace("${TITLE}", Title).replace("${MESSAGE}", Message)
 	, media_type="text/css");
 
 

@@ -8,7 +8,7 @@ from ... import Misono;
 
 """ Misono """
 @API.get("/CSS/{Token}", tags=["Misono Theme"])
-def Misono_CSS(R: fastapi.Request, Token: str) -> fastapi.responses.PlainTextResponse:
+def Discord(R: fastapi.Request, Token: str) -> fastapi.responses.PlainTextResponse:
 	# AUTHENTIFICATION
 	ujson = Account.Authentification.Token.Verify(Token);
 	if (type(ujson) == bool): Log.Stateless("Invalid Token"); return CSS_Error("Authentification Failed", "Invalid Token, could not log into Misono!\\aGo to https://misono.sirio-network.com and create a new account.\\a\\a The Misono Server Slam has ended and Misono is now under Closed Alpha! Thank you to all the 37 people who've tried Misono.\\a If you wish to continue using Misono, consider joining the TSN Discord and ask to be part of the Closed Alpha! (Or you can stay up to date about its public release there too.)\\a");
@@ -51,7 +51,7 @@ def Misono_CSS(R: fastapi.Request, Token: str) -> fastapi.responses.PlainTextRes
 			AMods.add(internal);
 			del internal; del variant;
 
-		mod_default: list[str] = cast(list[str], File.JSON_Read(f"../Misono_CSS/{Branch}/Defaults.json"));
+		mod_default: list[str] = cast(list[str], File.JSON_Read(f"../Discord/{Branch}/Defaults.json"));
 		mods_default: set[str] = set();
 		for m in mod_default:
 			internal, variant = m.split("+");
@@ -204,12 +204,12 @@ def Misono_CSS(R: fastapi.Request, Token: str) -> fastapi.responses.PlainTextRes
 		if (len(str_Alert) > 0):
 			str_Alert += f"\\a\\a Misono tried to automatically correct these errors, this message shouldn't appear again next time you fetch Misono.\\a ";
 			if (cJSON["CSS"]["Alert"] != ""): str_Alert += cJSON["CSS"]["Alert"];
-			cCSS += cast(str, File.Read("../Misono_CSS/Error/Common.css"));
-			cCSS += cast(str, File.Read("../Misono_CSS/Error/Alert.css"));
+			cCSS += cast(str, File.Read("../Discord/Error/Common.css"));
+			cCSS += cast(str, File.Read("../Discord/Error/Alert.css"));
 		elif (cJSON["CSS"]["Alert"] != ""):
 			str_Alert += cJSON["CSS"]["Alert"];
-			cCSS += cast(str, File.Read("../Misono_CSS/Error/Common.css"));
-			cCSS += cast(str, File.Read("../Misono_CSS/Error/Alert.css"));
+			cCSS += cast(str, File.Read("../Discord/Error/Common.css"));
+			cCSS += cast(str, File.Read("../Discord/Error/Alert.css"));
 
 
 		# Generic Debug Information
@@ -221,7 +221,7 @@ def Misono_CSS(R: fastapi.Request, Token: str) -> fastapi.responses.PlainTextRes
 		# Placeholders
 		cCSS = cCSS.replace("${STRING_WELCOME}", cJSON["CSS"]["Welcome"]);
 		cCSS = cCSS.replace("${STRING_USERS}", str(len(U_Logged)));
-		cCSS = cCSS.replace("${STRING_DEBUG}", str_Debug.replace(f"../Misono_CSS/{Branch}/", ""));
+		cCSS = cCSS.replace("${STRING_DEBUG}", str_Debug.replace(f"../Discord/{Branch}/", ""));
 		cCSS = cCSS.replace("${STRING_ALERT}", str_Alert);
 		cCSS = cCSS.replace("${USER_UUID}", uJSON["Account"]["UUID"]);
 		cCSS = cCSS.replace("${USER_DATA}", File.json.dumps((uJSON), indent=8).replace("\n", "\\a "));

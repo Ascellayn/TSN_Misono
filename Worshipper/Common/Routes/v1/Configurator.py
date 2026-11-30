@@ -12,7 +12,7 @@ async def Configurator_HTML(R: fastapi.Request, Token: str) -> str:
 	if (t): Account.Data.Save.User(uJSON["Account"]["UUID"], cast(Type.Misono_JSON, t[1]));
 
 	cJSON: Type.Worshipper_Config = cast(Type.Worshipper_Config, File.JSON_Read("Config.json"));
-	Worshippers: list[str] = Misono.Parser.Get.Worshippers("../Misono_CSS/Eleison");
+	Worshippers: list[str] = Misono.Parser.Get.Worshippers("../Discord/Eleison");
 
 	tHTML_Account_Settings: str = cast(str, File.Read("Frontend/Account/Settings.html"));
 	tHTML_Account_Telemetry: str = cast(str, File.Read("Frontend/Account/TelemetryON.html" if uJSON["Account"]["Telemetry"] else "Frontend/Account/TelemetryOFF.html"));
