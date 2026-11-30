@@ -1,0 +1,78 @@
+.theme-light {
+	--Black_Primary: var(--Arellyan-Sun);
+	--Black_Secondary: var(--Arellyan-Day);
+	--Black_Tertiary: var(--Arellyan-Sky);
+	--BlackI_Primary: var(--Arellyan-Moon);
+	--BlackI_Secondary: var(--Arellyan-Night);
+	--BlackI_Tertiary: var(--Arellyan-Abyss);
+
+	--White_Primary: var(--Ascellyan-Sun);
+	--White_Secondary: var(--Ascellyan-Day);
+	--White_Tertiary: var(--Ascellyan-Sky);
+	--WhiteI_Primary: var(--Ascellyan-Moon);
+	--WhiteI_Secondary: var(--Ascellyan-Night);
+	--WhiteI_Tertiary: var(--Ascellyan-Abyss);
+
+	--Grey_Primary: var(--Sagittariian-Sun);
+	--Grey_Secondary: var(--Sagittariian-Day);
+	--Grey_Tertiary: var(--Sagittariian-Sky);
+	--GreyI_Primary: var(--Sagittariian-Moon);
+	--GreyI_Secondary: var(--Sagittariian-Night);
+	--GreyI_Tertiary: var(--Sagittariian-Abyss);
+
+	--Red_Primary: var(--Wakamo-Sun);
+	--Red_Secondary: var(--Wakamo-Day);
+	--Red_Tertiary: var(--Wakamo-Sky);
+	--RedI_Primary: var(--Wakamo-Moon);
+	--RedI_Secondary: var(--Wakamo-Night);
+	--RedI_Tertiary: var(--Wakamo-Abyss);
+
+	--Orange_Primary: var(--Maple-Sun);
+	--Orange_Secondary: var(--Maple-Day);
+	--Orange_Tertiary: var(--Maple-Sky);
+	--OrangeI_Primary: var(--Maple-Moon);
+	--OrangeI_Secondary: var(--Maple-Night);
+	--OrangeI_Tertiary: var(--Maple-Abyss);
+
+	--Yellow_Primary: var(--Seia-Sun);
+	--Yellow_Secondary: var(--Seia-Day);
+	--Yellow_Tertiary: var(--Seia-Sky);
+	--YellowI_Primary: var(--Seia-Moon);
+	--YellowI_Secondary: var(--Seia-Night);
+	--YellowI_Tertiary: var(--Seia-Abyss);
+
+	--Green_Primary: var(--Otogi-Sun);
+	--Green_Secondary: var(--Otogi-Day);
+	--Green_Tertiary: var(--Otogi-Sky);
+	--GreenI_Primary: var(--Otogi-Moon);
+	--GreenI_Secondary: var(--Otogi-Night);
+	--GreenI_Tertiary: var(--Otogi-Abyss);
+
+	--Cyan_Primary: var(--Glacier-Sun);
+	--Cyan_Secondary: var(--Glacier-Day);
+	--Cyan_Tertiary: var(--Glacier-Sky);
+	--CyanI_Primary: var(--Glacier-Moon);
+	--CyanI_Secondary: var(--Glacier-Night);
+	--CyanI_Tertiary: var(--Glacier-Abyss);
+
+	--Blue_Primary: var(--Marine-Sun);
+	--Blue_Secondary: var(--Marine-Day);
+	--Blue_Tertiary: var(--Marine-Sky);
+	--BlueI_Primary: var(--Marine-Moon);
+	--BlueI_Secondary: var(--Marine-Night);
+	--BlueI_Tertiary: var(--Marine-Abyss);
+
+	--Purple_Primary: var(--Nebula-Sun);
+	--Purple_Secondary: var(--Nebula-Day);
+	--Purple_Tertiary: var(--Nebula-Sky);
+	--PurpleI_Primary: var(--Nebula-Moon);
+	--PurpleI_Secondary: var(--Nebula-Night);
+	--PurpleI_Tertiary: var(--Nebula-Abyss);
+
+	--Pink_Primary: var(--Mika-Sun);
+	--Pink_Secondary: var(--Mika-Day);
+	--Pink_Tertiary: var(--Mika-Sky);
+	--PinkI_Primary: var(--Mika-Moon);
+	--PinkI_Secondary: var(--Mika-Night);
+	--PinkI_Tertiary: var(--Mika-Abyss);
+}

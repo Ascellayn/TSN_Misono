@@ -1,0 +1,4 @@
+/* DISCORD STOP HARDCODING COLORS INTO GENERIC ASS VARIABLES I BEG YOU */
+div[class^="message_"][class*="replying_"] {
+	background: rgba(var(--Cyan_Primary), var(--UI_Opacity_Hint)) !important;
+}

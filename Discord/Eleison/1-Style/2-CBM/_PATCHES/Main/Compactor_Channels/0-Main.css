@@ -1,0 +1,19 @@
+.theme-darker {
+	[class^="content_"]:not(:has([class^="page_"] [class^="callContainer_"])) .sidebarList__5e434, /* >:( */
+	[class^="content_"]:has([class^="page_"] [class^="callContainer_"]) .sidebar__5e434:not(:hover) .sidebarList__5e434 { /* >:( */
+		background: transparent;
+		backdrop-filter: unset;
+	}
+	[class^="callContainer_"] { margin-left: 37px; }
+	div[class^="content_"] > div[class^="sidebar_"] {
+		> div[class^="sidebarList_"] {
+			transition: width var(--Transition_Normal), backdrop-filter var(--Transition_Normal), background var(--Transition_Normal);
+			transition-timing-function: var(--Curve_SlashBounce);
+		}
+	}
+	div[class^="content_"] > div[class^="sidebar_"]:hover {
+		> div[class^="sidebarList_"] {
+			backdrop-filter: blur(var(--Blur_Heavy));
+		}
+	}
+}

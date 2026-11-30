@@ -1,0 +1,1 @@
+### Allows messages to be fully behind the chat bar.

@@ -1,0 +1,64 @@
+[class^="categories_"] {
+	::after {
+		color: var(--Text);
+		white-space: pre-wrap;
+		line-height: 1.25rem;
+		padding-bottom: 0.5rem;
+	}
+
+	[data-nav-anchor-key="account_removal_category"] {
+		> div:nth-last-child(1) > div:nth-last-child(1) > div:nth-last-child(1) > div:nth-last-child(1)::after {
+			content: "About Misono";
+
+			/* Copied from Discord's headers */
+			font-size: 24px;
+			font-weight: 400;
+			line-height: 1.25;
+		}
+		> div:nth-last-child(1) > div:nth-last-child(1) > div:nth-last-child(1)::after {
+			content: "Misono is a passion project by Ascellayn, it is a direct successor of his previous theme: 'Flashcord', and like it, it aims to bring TSNDL's modern, sleek and smooth interface to Discord.\a\a\br\
+Misono wouldn't be possible without the following people, please give them a warm thanks ❤️\a\br\
+\br\
+═ 🚀 SPECIAL THANKS ═\a\br\
+💬  'Attacking xd'\a\br\
+— Atacantul, here since the beginning of the Flashcord and Misono days, hardcore bug hunter.\a\br\
+\br\
+\a ═ ☕ KO-FI SUPPORTERS ═ \a\br\
+💸  'be a catgirl and meow :3'\a\br\
+— Lumi (1€), 04/07/2026\a\br\
+\br\
+\a ═ 🌠 GITHUB STARS (updates automatically every 24 hours) ═ \a\br\
+${GITHUB_STARS} \a\br\
+";
+		}
+		> div:nth-last-child(1) > div:nth-last-child(1)::after {
+			content: "Misono User Data & Debug Information";
+			padding-top: 2rem;
+
+			/* Copied from Discord's headers */
+			font-size: 24px;
+			font-weight: 400;
+			line-height: 1.25;
+		}
+
+		> div:nth-last-child(1)::after {
+			content: "The Sirio Network is commited to respecting user privacy. Therefore, your data is always available right here and is always up to date when you fetch Misono.\a To delete your account, head over to the Misono website. If you lost your Token and UUID, your account will be automatically deleted after one month.\a \a Please remember to NOT share your token nor UUID to anyone, as one of these is enough for us, upon being requested by email to delete your account.";
+		}
+	}
+	[data-nav-anchor-key="account_removal_category"]::after {
+		content: '${USER_DATA} \a\a === MISONO WORSHIPPER DEBUG START === \a\a' 'Misono Worshipper Version: ${MISONO_WORSHIPPER_VERSION}\a TSN Abstracter Version: ${MISONO_WORSHIPPER_TSNA}\a\a' "${STRING_DEBUG}";
+		white-space: break-spaces;
+		font-family: "Fixedsys Excelsior";
+		overflow-x: scroll;
+		white-space: pre-wrap;
+
+		transition: filter var(--Transition_XTXSlow) var(--Curve_Slash);
+		filter: blur(var(--Blur_Heavy));
+	} [data-nav-anchor-key="account_removal_category"]:hover::after { filter: blur(0); }
+}
+[class^="categories_"]:has([data-nav-anchor-key="account_removal_category"])::after {
+	content: "Misono (CSS) © The Sirio Network (2026) - TSN License 2.1 Strict\a Misono (Worshipper) © The Sirio Network (2026) - All Rights Reserved";
+	padding-top: 2rem;
+	font-weight: 100;
+	white-space: pre-wrap;
+}

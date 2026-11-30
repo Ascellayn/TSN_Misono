@@ -1,0 +1,6 @@
+[role="button"],
+[role="link"], [role="listitem"] {
+	svg {
+		transition: color var(--Transition_Normal) var(--Curve_Slash);
+	}
+}

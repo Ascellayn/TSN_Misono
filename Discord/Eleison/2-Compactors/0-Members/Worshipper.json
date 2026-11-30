@@ -1,0 +1,26 @@
+{
+	"Info": {
+		"Name": "Misono Member Compactor",
+		"Internal": "Compactor_Members",
+		"Preview": {
+			"Main": "https://misono.sirio-network.com/Ressource/Preview/Compactor_Member.webp"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals"
+				],
+				"Soft": [
+					"Style_GameActivity"
+				],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Main"
+		],
+		"Settings": {}
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"Info": {
+		"Name": "Misono Style - Game Activity",
+		"Internal": "Style_GameActivity",
+		"Preview": {
+			"Main": "https://misono.sirio-network.com/Ressource/Preview/Style_GameActivity.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals"
+				],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Main"
+		],
+		"Settings": {}
+	}
+}

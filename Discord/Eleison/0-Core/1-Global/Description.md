@@ -1,0 +1,3 @@
+### Core Module for Project Misono, imports namely **TSNDL Colors and Variables**.
+This is likely the most critical Module of Misono, disabling it will severely impact the looks of the whole client. If you've got custom color overrides yourself, you could turn this off. Although Misono was very much intended to be used with this.
+This module is also responsible for showing the Misono Worshipper login notification and eventual account / CSS notices.

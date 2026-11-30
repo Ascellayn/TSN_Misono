@@ -1,0 +1,5 @@
+/* Helps with blurring stuff behind chat bar */
+
+main[class^="chatContent_"] {
+
+}

@@ -1,0 +1,14 @@
+div[class^="content_"] > div[class^="sidebar_"] > section[class^="panels_"] {
+	> [class^="wrapper_"] {
+		transition: opacity var(--Transition_Slow);
+		transition-timing-function: var(--Curve_Default);
+		opacity: 0;
+
+		pointer-events: none;
+	}
+}
+
+div[class^="content_"] > div[class^="sidebar_"]:hover > section[class^="panels_"] > [class^="wrapper_"] {
+	opacity: 1;
+	pointer-events: all;
+}

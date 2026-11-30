@@ -1,0 +1,3 @@
+[class^="sidebarList_"] nav ul li [class^="children_"] [class^="text-"] {
+	color: var(--Text_Cyan) !important;
+}

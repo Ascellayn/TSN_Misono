@@ -1,0 +1,26 @@
+main[class^="chatContent_"] + div[class^="container_"] {
+	translate: 198px;
+	margin-left: -198px;
+
+	transition: translate var(--Transition_Normal);
+	transition-timing-function: var(--Curve_SlashBounce);
+
+
+	[class^="membersGroup_"],
+	div[class^="member_"] > div > div[class^="container_"],
+	div[class^="infoSection_"] { /* ← Causes soft-dependency with Style_GameActivity */
+		transition: opacity var(--Transition_Normal);
+		transition-timing-function: var(--Curve_Slash);
+		opacity: 0 !important;
+	}
+}
+main[class^="chatContent_"] + div[class^="container_"]:hover {
+	translate: 0;
+
+
+	[class^="membersGroup_"],
+	div[class^="member_"] > div > div[class^="container_"],
+	div[class^="infoSection_"] { /* ← Causes soft-dependency with Style_GameActivity */
+		opacity: 1 !important;
+	}
+}

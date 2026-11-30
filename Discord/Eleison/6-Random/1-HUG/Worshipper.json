@@ -1,0 +1,45 @@
+{
+	"Info": {
+		"Name": "TEST",
+		"Internal": "HUG_MIKA",
+		"Preview": {
+			"Main": "https://misono.sirio-network.com/Ressource/Preview/Random_Splash.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Main"
+		],
+		"Settings": {
+			"¤": {
+				"MOTD": {
+					"Placeholder": "SPLASH",
+					"Type": "str",
+					"Condition": "Timed",
+					"Default": {
+						"0": "Hug a Mika a Night keeps your smile shining bright~",
+						"21600": "Hug a Mika a Day keeps your sanity away~",
+						"68400": "Hug a Mika a Night keeps your smile shining bright~"
+					}
+				},
+				"TEST": {
+					"Placeholder": "SPLASH",
+					"Type": "str",
+					"Condition": "Random",
+					"Default": [
+						"Happy 3rd anniversary Flashcord!",
+						"Hug a Mika a Day keeps your sanity away~",
+						"Hug a Mika a Night keeps your smile shining bright~"
+					]
+				}
+			}
+		}
+	}
+}

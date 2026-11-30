@@ -1,0 +1,1 @@
+Change the splash text that appears in user settings.

@@ -1,0 +1,24 @@
+{
+	"Info": {
+		"Name": "Misono Style - Animations",
+		"Internal": "Style_Animations",
+		"Preview": {
+			"TSNDL": "https://misono.sirio-network.com/Ressource/Preview/Style_Animations.webp"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals"
+				],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"TSNDL"
+		],
+		"Settings": {}
+	}
+}

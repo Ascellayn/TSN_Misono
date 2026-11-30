@@ -1,0 +1,27 @@
+{
+	"Info": {
+		"Name": "Misono Channel Compactor",
+		"Internal": "Compactor_Channels",
+		"Preview": {
+			"Main": "https://misono.sirio-network.com/Ressource/Preview/Compactor_Chat.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals",
+					"Misono_User_Panel"
+				],
+				"Soft": [
+					"Misono_Style"
+				],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Main"
+		],
+		"Settings": {}
+	}
+}

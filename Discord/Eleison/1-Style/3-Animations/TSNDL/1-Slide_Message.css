@@ -1,0 +1,9 @@
+[data-list-id="chat-messages"] > [class^="messageListItem_"]:has([class*="isSending_"]) {
+	translate: -100%;
+}
+
+[data-list-id="chat-messages"] > [class^="messageListItem_"]:not(:has([class*="isSending_"])) {
+	--Initial: -100%;
+	animation: Translate var(--Animation_Slow);
+	animation-timing-function: var(--Curve_Default);
+}

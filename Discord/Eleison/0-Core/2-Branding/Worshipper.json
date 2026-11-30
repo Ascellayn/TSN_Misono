@@ -1,0 +1,26 @@
+{
+	"Info": {
+		"Name": "Misono Branding",
+		"Internal": "Core_Branding",
+		"Preview": {
+			"Misono": "https://misono.sirio-network.com/Ressource/Preview/Core_Branding.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals"
+				],
+				"Soft": [
+					"Random_AccountDeletion"
+				],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Misono"
+		],
+		"Settings": {}
+	}
+}

@@ -1,0 +1,38 @@
+main[class^="chatContent_"] > form {
+	padding: var(--UI_Padding);
+	[class^="channelTextArea_"] {
+		background: rgba(var(--Primary), var(--UI_Opacity_Solid));
+
+		[class^="scrollableContainer_"] { border-radius: var(--UI_Border-Radius); }
+		> [class^="stackedBars_"] {
+			position: relative;
+			background: transparent;
+		}
+	}
+
+	> [class^="typing_"] {
+		--Initial: 0 2rem;
+		animation: Translate var(--Animation_XSlow) var(--Curve_Slash);
+		z-index: -1; /* For blurs */
+
+		> [class^="typingDots_"] {
+			position: absolute; right: calc(var(--UI_Padding) * 2);
+			opacity: var(--UI_Opacity_Solid);
+			overflow: visible;
+
+			> svg { display: none; }
+			> span:first-of-type {
+				transform: translateY(-0.5rem);
+				padding: calc(var(--UI_Padding) / 3);
+
+				background: rgba(var(--Secondary), var(--UI_Opacity_Background));
+				border: var(--UI_Border-Size) solid rgba(var(--Primary), var(--UI_Opacity_Background));
+				border-radius: calc(var(--UI_Border-Radius) / 3);
+			}
+		}
+		
+		> [class^="cooldownWrapper_"] {
+			margin: 0.5rem 0 0 var(--UI_Padding);
+		}
+	}
+}

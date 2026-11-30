@@ -1,0 +1,22 @@
+{
+	"Info": {
+		"Name": "Misono Font",
+		"Internal": "Core_Font",
+		"Preview": {
+			"TSNDL": "https://misono.sirio-network.com/Ressource/Preview/Core_Font.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"TSNDL"
+		],
+		"Settings": {}
+	}
+}

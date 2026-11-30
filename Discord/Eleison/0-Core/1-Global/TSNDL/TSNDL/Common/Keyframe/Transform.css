@@ -1,0 +1,25 @@
+@keyframes Translate {
+	0% { translate: var(--Initial, 0rem); opacity: 0;}
+	100% { translate: var(--Final, 0rem); }
+}
+
+@keyframes Translate_Opaque {
+	0% { translate: var(--Initial, 0rem); }
+	100% { translate: var(--Final, 0rem); }
+}
+
+@keyframes Translate_Background {
+	0% { background-position: var(--Initial, 0rem); }
+	100% { background-position: var(--Final, 0rem); }
+}
+
+
+@keyframes Scale {
+	0% { scale: var(--Initial, 0); opacity: 0;}
+	100% { scale: var(--Final, 1);}
+}
+
+@keyframes Scale_Opaque {
+	0% { scale: var(--Initial, 0); }
+	100% { scale: var(--Final, 1); }
+}

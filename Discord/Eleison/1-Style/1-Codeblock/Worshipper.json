@@ -1,0 +1,26 @@
+{
+	"Info": {
+		"Name": "Misono Style - Code",
+		"Internal": "Style_Code",
+		"Preview": {
+			"TSNDL": "https://misono.sirio-network.com/Ressource/Preview/Style_Code.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals"
+				],
+				"Soft": [
+					"Style_Core"
+				],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"TSNDL"
+		],
+		"Settings": {}
+	}
+}

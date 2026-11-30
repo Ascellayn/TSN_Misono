@@ -1,0 +1,8 @@
+main[class^="chatContent_"] + div[class^="container_"] {
+	div[role="list"] > div,
+	div[role="list"] > h3 {
+		--Initial: calc(var(--custom-member-list-width) - 16px);
+		animation: Translate var(--Animation_XSlow);
+		animation-timing-function: var(--Curve_Default);
+	}
+}

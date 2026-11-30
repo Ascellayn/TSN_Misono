@@ -1,0 +1,2 @@
+### Core Module for Project Misono, imports the Roboto and Fixedsys Excelsior Fonts.
+**If you have other CSS / a theme, this module may not work at all if Misono doesn't get loaded first.** Make sure to verify that it is indeed being loaded first if the font isn't displaying correctly.

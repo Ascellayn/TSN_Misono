@@ -1,0 +1,55 @@
+{
+	"Info": {
+		"Name": "Misono Globals",
+		"Internal": "Core_Globals",
+		"Preview": {
+			"TSNDL": "https://sirio-network.com/Root/Banner/TSNDL.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"TSNDL"
+		],
+		"Settings": {
+			"¤": {
+				"Blur Multiplier": {
+					"Placeholder": "B.MULT",
+					"Type": "str",
+					"Condition": "Static",
+					"Default": "1"
+				},
+				"Transition Speed Multiplier": {
+					"Placeholder": "T.MULT",
+					"Type": "str",
+					"Condition": "Static",
+					"Default": "1"
+				},
+				"Animation Speed Multiplier": {
+					"Placeholder": "A.MULT",
+					"Type": "str",
+					"Condition": "Static",
+					"Default": "1"
+				},
+				"Primary Font": {
+					"Placeholder": "F.PRIMARY",
+					"Type": "str",
+					"Condition": "Static",
+					"Default": "Roboto"
+				},
+				"Monospace Font": {
+					"Placeholder": "F.MONOSPACE",
+					"Type": "str",
+					"Condition": "Static",
+					"Default": "Fixedsys Excelsior"
+				}
+			}
+		}
+	}
+}

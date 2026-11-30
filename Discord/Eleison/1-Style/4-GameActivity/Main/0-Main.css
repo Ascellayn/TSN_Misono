@@ -1,0 +1,18 @@
+main[class^="chatContent_"] + div[class^="container_"] {
+	div[role="list"] > div:not([class]) {
+		div[role="listitem"] {
+			div[class^="container_"] {
+				max-height: 56px;
+				margin-inline-start: 4px;
+			}
+
+			> div,
+			[class^="cardRow_"] {
+				flex-direction: row-reverse;
+				img {
+					max-width: 32px !important; max-height: 32px !important;
+				}
+			}
+		}
+	}
+}

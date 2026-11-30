@@ -1,0 +1,25 @@
+{
+	"Info": {
+		"Name": "Misono Style - Blur",
+		"Internal": "Style_Blur",
+		"Preview": {
+			"TSNDL": "https://misono.sirio-network.com/Ressource/Preview/Style_Blur.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals",
+					"Style_Core"
+				],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"TSNDL"
+		],
+		"Settings": {}
+	}
+}

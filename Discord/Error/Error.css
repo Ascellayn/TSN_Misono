@@ -1,0 +1,6 @@
+#app-mount > div:not([class])::after {
+	content: "[Misono Worshipper] Error:\a${TITLE}\a${MESSAGE}\a\aIf this problem persists, report it to The Sirio Network's Administrators.\ahttps://sirio-network.com/contact\a";
+
+	background: rgba(var(--Red_Primary), var(--UI_Opacity_Floating));
+	border: var(--UI_Border-Size) solid rgba(var(--Red_Primary), var(--UI_Opacity_Background));
+}

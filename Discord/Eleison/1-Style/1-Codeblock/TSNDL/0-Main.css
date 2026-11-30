@@ -1,0 +1,59 @@
+pre {
+	> [class^="codeContainer_"] {
+		max-width: unset !important;
+	}
+	.hljs {
+		padding: calc(var(--UI_Padding) * 2) !important;
+		border-radius: var(--UI_Border-Radius);
+	}
+}
+
+
+
+:root {
+	--text-code: rgba(var(--IPrimary), 0.95);
+	--text-code-attribute: rgba(var(--Cyan_Primary), 0.95);
+	--text-code-addition: rgba(var(--Green_Primary), 0.95);
+	--text-code-comment: rgba(var(--Sagittariian-Sky), 0.95);
+	--text-code-decorator: rgba(var(--Orange_Secondary), 0.95);
+	.hljs-doctag { color: rgba(var(--Red_Primary), 0.95) !important; }
+	--text-code-keyword: rgba(var(--Orange_Secondary), 0.95);
+	--text-code-link: rgba(var(--Cyan_Primary), 0.95);
+	--text-code-number: rgba(var(--Purple_Secondary), 0.95);
+	--text-code-property: rgba(var(--IPrimary), 0.95);
+	--text-code-section: rgba(var(--Green_Tertiary), 0.95);
+	--text-code-string: rgba(var(--Green_Tertiary), 0.95);
+	.hljs-subst { color: rgba(var(--Green_Tertiary), 0.95) !important; }
+	--text-code-tag: rgba(var(--Cyan_Primary), 0.95);
+	--text-code-title: rgba(var(--IPrimary), 0.95);
+	--text-code-type: rgba(var(--Cyan_Primary), 0.95); /* Causes issues with CSS functions and etc. */
+	--text-code-variable: rgba(var(--IPrimary), 0.95);
+
+
+
+	
+	--text-code-builtin: var(--Text_Pink);
+	--text-code-bullet: var(--Text_Pink);
+	--text-code-deletion: var(--Text_Pink);
+}
+
+
+.theme-light {
+	.hljs {
+		border: calc(var(--UI_Border-Size) / 2) solid rgba(var(--Tertiary), var(--UI_Opacity_Solid)) !important;
+	}
+	.hljs-title.function_ {
+		color: rgba(var(--Seia-Sky), 0.95) !important;
+	}
+	pre code { background: rgba(var(--Primary), 0.95) !important; }
+}
+
+.theme-dark {
+	.hljs {
+		border: calc(var(--UI_Border-Size) / 2) solid rgba(var(--Secondary), var(--UI_Opacity_Solid)) !important;
+	}
+	.hljs-title.function_ {
+		color: rgba(var(--Seia-Abyss), 0.95) !important;
+	}
+	pre code { background: rgba(var(--Tertiary), 0.95) !important; }
+}

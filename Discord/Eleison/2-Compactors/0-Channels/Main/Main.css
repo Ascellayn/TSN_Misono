@@ -1,0 +1,33 @@
+div[class^="content_"] > div[class^="page_"] main, /* Chatting / DMs */
+div[class^="content_"] > div[class^="page_"] [data-list-id^="forum-channel-list-"] /* Forums */
+{ margin-left: 54px; }
+
+div[class^="content_"] > div[class^="sidebar_"] {
+	overflow: visible !important; z-index: 16;
+	> div[class^="sidebarList_"] {
+		position: absolute; left: 64px; top: 46px; grid-area: none;
+		height: calc(100% - 47px); width: 37px;
+		border: none;
+		background: rgba(var(--Primary), var(--UI_Opacity_Solid));
+		border-radius: 0;
+
+		transition: width var(--Transition_Normal);
+		transition-timing-function: var(--Curve_SlashBounce);
+
+		> nav {
+			display: block !important; width: calc(var(--custom-guild-sidebar-width) - var(--custom-guild-list-width) - 1px);
+			background: transparent;
+			overflow: hidden scroll; scrollbar-width: none;
+			ul[class="content_"] {
+				padding-bottom: 32px;
+			}
+		}
+	}
+}
+div[class^="content_"] > div[class^="sidebar_"]:hover > div[class^="sidebarList_"],
+div[class^="content_"] > div[class^="sidebar_"]:has([class^="sidebarResizeHandle_"]:active) > .sidebarList__5e434 { /*[!]*/
+	width: calc(var(--custom-guild-sidebar-width) - var(--custom-guild-list-width) - 1px);
+}
+
+/* Without this, because of absolute, causes part of the call to get obscured by the channel list */
+[class^="callContainer_"] { margin-left: 37px; }

@@ -1,0 +1,68 @@
+:root {
+	--UI_Padding: 0.571rem;
+	--UI_Opacity_Floating: 0.5;
+	--UI_Opacity_Background: 0.25;
+	--Blur_Heavy: calc(var(--Blur_Multiplier, 1) * 1.143rem);
+	--Curve_SlashBounce: cubic-bezier(0.5, 0, 0.1, 1.05);
+	--Animation_HySlow: calc(var(--Animation_Multiplier, 1) * 8s);
+	--UI_Border-Size: 0.286rem;
+	--UI_Border-Radius: 2.357rem;
+
+	--Seia-Sun: 255, 255, 30; /* #ffff1e */
+	--Wakamo-Sun: 255, 30, 30; /* #ff1e1e */
+	--Nebula-Sun: 175, 30, 255; /* #af1eff */
+
+	--Seia-Moon: 175, 175, 10; /* #afaf0a */
+	--Wakamo-Moon: 155, 10, 10; /* #9b0a0a */
+	--Nebula-Moon: 95, 10, 135; /* #5f0a87 */
+}
+
+
+.theme-light {
+	--Yellow_Primary: var(--Seia-Sun);
+	--Red_Primary: var(--Wakamo-Sun);
+	--Purple_Primary: var(--Nebula-Sun);
+	--Text: var(--Text_Black);
+}
+
+.theme-dark {
+	--Yellow_Primary: var(--Seia-Moon);
+	--Red_Primary: var(--Wakamo-Moon);
+	--Purple_Primary: var(--Nebula-Moon);
+	--Text: var(--Text_White);
+}
+
+
+
+/* Login Notification */
+@keyframes Misono-Fake_CritNotification {
+	0% { translate: 8rem; opacity: 0; }
+	10% { translate: calc(-1 * var(--UI_Padding) * 2); opacity: 1; }
+	100% { translate: calc(-1 * var(--UI_Padding) * 2); opacity: 1; }
+}
+
+
+
+
+
+#app-mount > div:not([class])::after {
+	display: block;
+	position: absolute; top: calc(var(--UI_Padding) / 2); right: 0; z-index: 6948; transform: translateY(32px);
+	translate: calc(-1 * var(--UI_Padding) * 2);
+	min-width: 50vw; max-width: 50vw; white-space: pre; line-height: 1.2;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	word-break: break-word;
+
+	color: var(--Text);
+	border-radius: var(--UI_Border-Radius); padding: var(--UI_Padding);
+	pointer-events: none;
+
+	backdrop-filter: blur(var(--Blur_Heavy));
+
+	animation: Misono-Fake_CritNotification var(--Animation_HySlow);
+	animation-timing-function: var(--Curve_SlashBounce);
+
+	pointer-events: none;
+	user-select: none;
+}

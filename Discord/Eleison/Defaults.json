@@ -1,0 +1,18 @@
+[
+	"Core_Font+TSNDL",
+	"Core_Globals+TSNDL",
+	"Core_Branding+Misono",
+	"Style_Core+TSNDL",
+	"Style_Code+TSNDL",
+	"Theme_CBM+Iridescent",
+	"Style_Animations+TSNDL",
+	"Style_Transitions+TSNDL",
+	"Style_Blur+TSNDL",
+	"Style_GameActivity+Main",
+	"Compactor_Channels+Main",
+	"Compactor_Members+Main",
+	"Misono_Focus+Main",
+	"Alternate_QuickActions+Main",
+	"EyeCandy_Blackout+Main",
+	"Random_AccountDeletion+Main"
+]

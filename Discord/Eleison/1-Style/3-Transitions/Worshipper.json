@@ -1,0 +1,24 @@
+{
+	"Info": {
+		"Name": "Misono Style - Transitions",
+		"Internal": "Style_Transitions",
+		"Preview": {
+			"TSNDL": "https://misono.sirio-network.com/Ressource/Preview/Style_Transitions.webp"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals"
+				],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"TSNDL"
+		],
+		"Settings": {}
+	}
+}

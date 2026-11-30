@@ -1,0 +1,96 @@
+:root {
+	--Text_White: rgba(var(--White_Primary), 0.95);
+	--Header_White: rgba(var(--White_Secondary), 0.9);
+	--Text_Grey: rgba(var(--Grey_Primary), 0.95);
+	--Header_Grey: rgba(var(--Grey_Secondary), 0.9);
+	--Text_Black: rgba(var(--Black_Primary), 0.95);
+	--Header_Black: rgba(var(--Black_Secondary), 0.9);
+
+
+	--Text_Red: rgba(var(--Red_Primary), 0.95);
+	--Header_Red: rgba(var(--Red_Secondary), 0.9);
+	--Text_Orange: rgba(var(--Orange_Primary), 0.95);
+	--Header_Orange: rgba(var(--Orange_Secondary), 0.9);
+	--Text_Yellow: rgba(var(--Yellow_Primary), 0.95);
+	--Header_Yellow: rgba(var(--Yellow_Secondary), 0.9);
+	--Text_Green: rgba(var(--Green_Primary), 0.95);
+	--Header_Green: rgba(var(--Green_Secondary), 0.9);
+	--Text_Cyan: rgba(var(--Cyan_Primary), 0.95);
+	--Header_Cyan: rgba(var(--Cyan_Secondary), 0.9);
+	--Text_Blue: rgba(var(--Blue_Primary), 0.95);
+	--Header_Blue: rgba(var(--Blue_Secondary), 0.9);
+	--Text_Purple: rgba(var(--Purple_Primary), 0.95);
+	--Header_Purple: rgba(var(--Purple_Secondary), 0.9);
+	--Text_Pink: rgba(var(--Pink_Primary), 0.95);
+	--Header_Pink: rgba(var(--Pink_Secondary), 0.9);
+
+
+	--Text_Unavailable: var(--Text_Grey);
+	--Header_Unavailable: var(--Header_Grey);
+
+	--Link_Visited: rgba(var(--Purple_Primary), 0.95);
+	--Link_Visited-Hover: rgba(var(--Purple_Secondary), 0.9);
+
+	--Link_Unavailable: rgba(var(--Grey_Primary), 0.8);
+	--Link_Unavailable-Hover: rgba(var(--Grey_Secondary), 0.75);
+}
+
+.theme-light {
+	--Brightness_High: 1.1;
+	--Brightness_Medium: 1.075;
+	--Brightness_Low: 1.05;
+
+	--IBrightness_High: 0.3;
+	--IBrightness_Medium: 0.6;
+	--IBrightness_Low: 0.8;
+
+
+	--Text: var(--Text_Black);
+	--Header: var(--Header_Black);
+
+	--IText: var(--Text_White);
+	--IHeader: var(--Header_White);
+
+	--Solid: white;
+	--SolidI: black;
+	
+	--Primary: var(--White_Primary);
+	--Secondary: var(--White_Secondary);
+	--Tertiary: var(--White_Tertiary);
+	--IPrimary: var(--Black_Primary);
+	--ISecondary: var(--Black_Secondary);
+	--ITertiary: var(--Black_Tertiary);
+
+	--Link: rgba(var(--Blue_Primary), 0.8);
+	--Link_Hover: rgba(var(--Blue_Tertiary), 0.8);
+}
+
+.theme-dark {
+	--Brightness_High: 0.3;
+	--Brightness_Medium: 0.6;
+	--Brightness_Low: 0.8;
+
+	--IBrightness_High: 1.1;
+	--IBrightness_Medium: 1.075;
+	--IBrightness_Low: 1.05;
+
+
+	--Text: var(--Text_White);
+	--Header: var(--Header_White);
+
+	--IText: var(--Text_Black);
+	--IHeader: var(--Header_Black);
+
+	--Solid: black;
+	--SolidI: white;
+
+	--Primary: var(--Black_Primary);
+	--Secondary: var(--Black_Secondary);
+	--Tertiary: var(--Black_Tertiary);
+	--IPrimary: var(--White_Primary);
+	--ISecondary: var(--White_Secondary);
+	--ITertiary: var(--White_Tertiary);
+
+	--Link: rgba(var(--Cyan_Primary), 0.8);
+	--Link_Hover: rgba(var(--Cyan_Tertiary), 0.8);
+}

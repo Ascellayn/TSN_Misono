@@ -1,0 +1,24 @@
+{
+	"Info": {
+		"Name": "Misono Style - Chat Behind",
+		"Internal": "Style_ChatBehind",
+		"Preview": {
+			"Main": "https://misono.sirio-network.com/Ressource/Preview/Style_ChatBehind.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals"
+				],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Main"
+		],
+		"Settings": {}
+	}
+}

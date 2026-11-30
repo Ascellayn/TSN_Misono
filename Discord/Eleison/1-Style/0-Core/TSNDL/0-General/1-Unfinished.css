@@ -1,0 +1,9 @@
+section.theme-midnight > div[class^="upperContainer_"] > div[class^="children_"]::before {
+	position: absolute; right: 1rem;
+	content: "Misono's Midnight mode is unfinished, things may look odd!";
+	color: var(--Text); opacity: 0.5;
+
+	padding: var(--UI_Padding);
+	border-radius: var(--UI_Border-Radius);
+	background-color: rgba(var(--Red_Primary), var(--UI_Opacity_Background));
+}

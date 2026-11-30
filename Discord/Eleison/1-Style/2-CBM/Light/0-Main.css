@@ -1,0 +1,28 @@
+.theme-light {
+	/* THIS THEME IS EXPERIMENTAL AND DOES NOT ADHERE TO TSNDL'S GUIDELINES */
+	--background-accent: transparent;
+	--background-base-low: transparent;
+	--background-base-lower: transparent;
+	--background-base-lowest: transparent;
+
+
+
+	/* Using [class^="app_"] > [class^="bg_"] causes issues on non-vesktop clients */
+	body::after {
+		content: ""; z-index: -69;
+		position: absolute; top: 0; left: 0;
+		width: 100vw; height: 100vh;
+	
+		background: rgba(var(--Primary), var(--UI_Opacity_Floating));
+		backdrop-filter: blur(var(--Misono_Image-Blur, 8px));
+	}
+	body::before {
+		content: ""; z-index: -69;
+		position: absolute; top: 0; left: 0;
+		width: 100vw; height: 100vh;
+
+		background-position: center; background-repeat: no-repeat;
+		background-image: url("$(IMAGE)");
+		background-size: cover;
+	}
+}

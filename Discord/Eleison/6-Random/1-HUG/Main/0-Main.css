@@ -1,0 +1,16 @@
+@keyframes Splash {
+	0% { scale: 1; }
+	50% { scale: 1.1; }
+	100% { scale: 1; }
+}
+
+[data-mana-component="layer-modal"] [class^="sidebar_"] { margin-top: 4rem; }
+[data-mana-component="layer-modal"] [class^="sidebar_"]::before {
+	content: "$(SPLASH)";
+	position: absolute; 
+	max-width: 12rem; margin-top: -3.5rem; margin-left: 1rem;
+	color: rgba(var(--Yellow_Secondary, var(--UI_Opacity_Solid))); font-weight: 900;
+	rotate: -4deg;
+
+	animation: Splash 750ms linear infinite;
+}

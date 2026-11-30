@@ -1,0 +1,61 @@
+{
+	"Info": {
+		"Name": "Theme - Custom Background Mode",
+		"Internal": "Theme_CBM",
+		"Preview": {
+			"Light": "https://misono.sirio-network.com/Ressource/Preview/Theme_CBM+Light.png",
+			"Main": "https://misono.sirio-network.com/Ressource/Preview/Theme_CBM+Main.png",
+			"Iridescent": "https://misono.sirio-network.com/Ressource/Preview/Theme_CBM+Iridescent.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals"
+				],
+				"Soft": [
+					"Style_Blur"
+				],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Light",
+			"Main",
+			"Iridescent"
+		],
+		"Settings": {
+			"Light": {
+				"Image": {
+					"Placeholder": "IMAGE",
+					"Type": "str",
+					"Condition": "Static",
+					"Default": "https://misono.sirio-network.com/Ressource/104730750_p0.png"
+				}
+			},
+			"Main": {
+				"Image": {
+					"Placeholder": "IMAGE",
+					"Type": "str",
+					"Condition": "Static",
+					"Default": "https://misono.sirio-network.com/Ressource/115204201_p0.jpg"
+				}
+			},
+			"Iridescent": {
+				"Image": {
+					"Placeholder": "IMAGE",
+					"Type": "str",
+					"Condition": "Static",
+					"Default": "https://misono.sirio-network.com/Ressource/Misono_Low.webp"
+				},
+				"Weather": {
+					"Placeholder": "IMAGE",
+					"Type": "str",
+					"Condition": "Static",
+					"Default": "https://misono.sirio-network.com/Ressource/Weather_240.webp"
+				}
+			}
+		}
+	}
+}

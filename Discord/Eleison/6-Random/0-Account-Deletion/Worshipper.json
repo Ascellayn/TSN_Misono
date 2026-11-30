@@ -1,0 +1,22 @@
+{
+	"Info": {
+		"Name": "Remove Account Deletion",
+		"Internal": "Random_AccountDeletion",
+		"Preview": {
+			"Main": "https://misono.sirio-network.com/Ressource/Preview/Random_AccountDeletion.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Main"
+		],
+		"Settings": {}
+	}
+}

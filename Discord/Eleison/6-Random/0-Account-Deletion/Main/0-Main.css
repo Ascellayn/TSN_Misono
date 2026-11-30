@@ -1,0 +1,8 @@
+[data-nav-anchor-key="account_delete_setting"], [data-nav-anchor-key="account_disable_setting"] {
+	[class^="labelContainer_"], button
+	{ display: none; }
+}
+[data-nav-anchor-key="account_disable_setting"] {
+	height: 0;
+	margin: 0; padding: 0;
+}

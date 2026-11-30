@@ -1,0 +1,10 @@
+[role="link"], [role="listitem"], [class^="link_"], [role="menuitem"], [class^="button_"] {
+	transition: background var(--Transition_Normal) var(--Curve_Slash);
+	[class^="name_"], [class^="text-"], [class^="label_"] {
+		transition: color var(--Transition_Normal) var(--Curve_Slash);
+	}
+}
+
+[role="link"]:not(:has(> *)) {
+	transition: color var(--Transition_Normal) var(--Curve_Slash);
+}

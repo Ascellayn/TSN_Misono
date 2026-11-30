@@ -1,0 +1,3 @@
+div[class^="content_"] > div[class^="sidebar_"] > div[class^="sidebarList_"] {
+		backdrop-filter: blur(var(--Blur_Heavy));
+}

@@ -1,0 +1,5 @@
+.theme-darker {
+	body::before {
+		background-image: url("$(IMAGE)");
+	}
+}

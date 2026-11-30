@@ -1,0 +1,3 @@
+.theme-darker main[class^="chatContent_"] + div[class^="container_"] {
+	backdrop-filter: blur(var(--Blur_Heavy));
+}

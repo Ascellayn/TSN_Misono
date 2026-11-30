@@ -1,0 +1,51 @@
+:root {
+	/* General UI */
+	--Font_Primary: "$(F.PRIMARY)";
+	--Font_Monospace: "$(F.MONOSPACE)";
+
+	--UI_Outline-Size: 0.071rem;
+	--UI_Border-Size: 0.286rem;
+	--UI_Border-Radius: 2.357rem;
+	--UI_Border-Radius_Alt: 0.893rem;
+	--UI_Border-Radius_Circle: 6948px;
+	--UI_Border-Radius_Square: 0.143rem;
+	--UI_Margin: 0.571rem;
+	--UI_Padding: 0.571rem;
+
+	--Animation_Multiplier: $(A.MULT);
+	--Transition_Multiplier: $(T.MULT);
+	--Blur_Multiplier: $(B.MULT);
+
+	/* Variables with Modifiers */
+	--Animation_XFast: calc(var(--Animation_Multiplier) * 62.5ms);
+	--Animation_Fast: calc(var(--Animation_Multiplier) * 125ms);
+	--Animation_Normal: calc(var(--Animation_Multiplier) * 250ms);
+	--Animation_Slow: calc(var(--Animation_Multiplier) * 500ms);
+	--Animation_XSlow: calc(var(--Animation_Multiplier) * 1s);
+	--Animation_XTSlow: calc(var(--Animation_Multiplier) * 2s);
+	--Animation_XTXSlow: calc(var(--Animation_Multiplier) * 4s);
+	--Animation_HySlow: calc(var(--Animation_Multiplier) * 8s);
+
+	--Transition_XFast: calc(var(--Transition_Multiplier) * 62.5ms);
+	--Transition_Fast: calc(var(--Transition_Multiplier) * 125ms);
+	--Transition_Normal: calc(var(--Transition_Multiplier) * 250ms);
+	--Transition_Slow: calc(var(--Transition_Multiplier) * 500ms);
+	--Transition_XSlow: calc(var(--Transition_Multiplier) * 1s);
+	--Transition_XTSlow: calc(var(--Transition_Multiplier) * 2s);
+	--Transition_XTXSlow: calc(var(--Transition_Multiplier) * 4s);
+	--Transition_HyXSlow: calc(var(--Transition_Multiplier) * 8s);
+
+	--Blur_Heavy: calc(var(--Blur_Multiplier) * 1.143rem);
+	--Blur_Normal: calc(var(--Blur_Multiplier) * 0.571rem);
+	--Blur_Light: calc(var(--Blur_Multiplier) * 0.286rem);
+	--Blur_Feather: calc(var(--Blur_Multiplier) * 0.143rem);
+
+	--UI_Opacity_Solid: 0.8;
+	--UI_Opacity_Floating: 0.5;
+	--UI_Opacity_Background: 0.25;
+	--UI_Opacity_Hint: 0.1;
+
+	--Curve_Default: cubic-bezier(0.05, 0.9, 0.1, 1.05);
+	--Curve_SlashBounce: cubic-bezier(0.5, 0, 0.1, 1.05);
+	--Curve_Slash: cubic-bezier(0.5, 0, 0.1, 1);
+}

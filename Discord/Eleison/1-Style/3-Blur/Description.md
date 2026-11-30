@@ -1,0 +1,2 @@
+### TSNDL Blurring for Discord.
+This module is responsible for adding blur to most smaller elements inside of Discord. You can disable it for performance reasons, although this may make some things hard to read.

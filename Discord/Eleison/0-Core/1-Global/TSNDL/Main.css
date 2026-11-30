@@ -1,0 +1,55 @@
+:root {
+	--Misono-Branch: "Eleison";
+	--Misono-Version: "260715";
+}
+
+/* Login Notification */
+@keyframes Misono-Fake_Notification {
+	0% { translate: 8rem; opacity: 0; }
+	10% { translate: calc(-1 * var(--UI_Padding) * 2); opacity: 1; }
+	90% { translate: calc(-1 * var(--UI_Padding) * 2); opacity: 1; }
+	100% { translate: 8rem; }
+}
+
+#app-mount > div:not([class]) {
+	width: 100%;
+}
+
+/* Welcome Text */
+#app-mount > div:not([class])::before {
+	display: block;
+	position: absolute; top: calc(var(--UI_Padding) / 2); right: 0; z-index: 6948; transform: translateY(32px);
+	content: "[Misono " var(--Misono-Branch) " v" var(--Misono-Version)"] Logged on successfully!\a ${STRING_USERS} users have logged on in the past 24 hours.\a\a${STRING_WELCOME}";
+	min-width: 50vw; max-width: 50vw; white-space: pre; line-height: 1.2;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	word-break: break-word;
+	translate: 0 -100vw;
+
+	color: var(--Text);
+	background: rgba(var(--Green_Primary), var(--UI_Opacity_Floating));
+	border: var(--UI_Border-Size) solid rgba(var(--Green_Primary), var(--UI_Opacity_Background));
+	border-radius: var(--UI_Border-Radius); padding: var(--UI_Padding);
+	opacity: 0; pointer-events: none;
+
+	backdrop-filter: blur(var(--Blur_Heavy));
+
+	animation: Misono-Fake_Notification var(--Animation_HySlow);
+	animation-timing-function: var(--Curve_SlashBounce);
+
+	pointer-events: none;
+	user-select: none;
+}
+/* Delay Warnings */
+#app-mount > div:not([class])::after {
+	animation-name: Misono-Fake_Notification !important;
+	animation-delay: var(--Animation_HySlow) !important;
+	translate: 0 -100vw;
+	opacity: 0;
+}
+
+
+
+#app-mount {
+	height: 100vh;
+} /* Band-aid fix for sometimes the whole app getting displaced up */

@@ -1,0 +1,9 @@
+html {
+	/* Black Collection (Blue/Purple ish) */
+	--Arellyan-Abyss: 20, 0, 20; /* #140014 */
+	--Arellyan-Night: 30, 5, 30; /* #1e051e */
+	--Arellyan-Moon: 40, 10, 40; /* #280a28 */
+	--Arellyan-Sky: 60, 20, 60; /* #3c143c */ 
+	--Arellyan-Day: 70, 25, 70; /* #461946 */
+	--Arellyan-Sun: 80, 30, 80; /* #501e50 */
+}

@@ -1,0 +1,49 @@
+div[class^="notAppAsidePanel_"] > div[class^="layerContainer_"],
+[role="menu"] > div[class], [role="menu"] [role="group"] > div[class] /* Catch sub menus */ {
+	/* a LOT of floating elements, menus, etc */
+	> div[class^="clickTrapContainer_"] > div[class^="theme-"],
+	> div[class^="clickTrapContainer_"] > div[class^="submenuLayer_"] {
+		[class^="submenu_"][role="menu"]::before,
+		> [class]::before { /* Tooltips don't have blur because of performance concerns. */
+			position: absolute; top: 0; left: 0; z-index: -1;
+			content: ""; width: 100%; height: 100%;
+			backdrop-filter: blur(var(--Blur_Normal));
+
+			border-radius: var(--UI_Border-Radius);
+		}
+		> :not([class])::before { /* Instead they'll have a solid background */
+			position: absolute; top: 0; left: 0; z-index: -1;
+			content: ""; width: 100%; height: 100%;
+			background: rgb(var(--Primary));
+
+			border-radius: var(--UI_Border-Radius);
+		}
+		> div {
+			border-radius: var(--UI_Border-Radius);
+		}
+
+	}
+
+	/* Modals */
+	> div[class^="layer_"] > div[class^="focusLock_"] {
+		> :not([class^="carouselModal_"])::before { /* We ignore the Image Previewer because this is handled entirely differently by Misono_Focus */
+			position: absolute; top: 0; left: 0; z-index: -1;
+			content: ""; width: 100%; height: 100%;
+			backdrop-filter: blur(var(--Blur_Normal));
+
+			border-radius: var(--UI_Border-Radius);
+		}
+		> div { 
+			border-radius: var(--UI_Border-Radius); 
+		}
+	}
+}
+
+/* / menu */
+[class^="autocomplete_"]::before {
+	position: absolute; top: 0; left: 0; z-index: -1;
+	content: ""; width: 100%; height: 100%;
+	backdrop-filter: blur(var(--Blur_Normal));
+
+	border-radius: var(--UI_Border-Radius);
+}

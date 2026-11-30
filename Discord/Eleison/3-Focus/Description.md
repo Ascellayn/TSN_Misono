@@ -1,0 +1,2 @@
+### Scales down the main window when a focused modal exists.
+This adds depth to Misono and it helps you focus on whatever big popup (modal) is currently active by bluring (`Style_Blur` required) and zooming out the main application.

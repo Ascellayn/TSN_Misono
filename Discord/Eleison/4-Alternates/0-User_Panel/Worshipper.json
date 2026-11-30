@@ -1,0 +1,25 @@
+{
+	"Info": {
+		"Name": "Alternate Quick Actions",
+		"Internal": "Alternate_QuickActions",
+		"Preview": {
+			"Main": "https://misono.sirio-network.com/Ressource/Preview/Alternate_QuickActions.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals",
+					"Compactor_Channels"
+				],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Main"
+		],
+		"Settings": {}
+	}
+}

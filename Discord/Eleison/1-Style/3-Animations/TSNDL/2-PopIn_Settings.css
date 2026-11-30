@@ -1,0 +1,7 @@
+/* Settings Modal tweaks */
+div[class^="appAsidePanelWrapper_"] div[data-mana-component="layer-modal"] {
+	--Initial: 0.8;
+	animation: Scale var(--Animation_Slow);
+	animation-timing-function: var(--Curve_Default);
+	transform: unset !important;
+}

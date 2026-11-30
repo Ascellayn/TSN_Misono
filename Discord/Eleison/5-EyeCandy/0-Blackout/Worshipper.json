@@ -1,0 +1,24 @@
+{
+	"Info": {
+		"Name": "Blackout",
+		"Internal": "EyeCandy_Blackout",
+		"Preview": {
+			"Main": "https://misono.sirio-network.com/Ressource/Preview/EyeCandy_Blackout.png"
+		}
+	},
+	"Module": {
+		"Compatibility": {
+			"Dependencies": {
+				"Hard": [
+					"Core_Globals"
+				],
+				"Soft": [],
+				"Breaking": []
+			}
+		},
+		"Variants": [
+			"Main"
+		],
+		"Settings": {}
+	}
+}

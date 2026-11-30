@@ -1,0 +1,9 @@
+html {
+	/* Blue */
+	--Marine-Abyss: 10, 0, 105; /* #0a0069 */
+	--Marine-Night: 15, 0, 130; /* #0f0082 */
+	--Marine-Moon: 20, 0, 155; /* #14009b */
+	--Marine-Sky: 30, 0, 205; /* #1e00cd */
+	--Marine-Day: 35, 0, 230; /* #2300e6 */
+	--Marine-Sun: 40, 0, 255; /* #2800ff */
+}

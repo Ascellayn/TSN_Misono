@@ -1,0 +1,615 @@
+.theme-light, .theme-dark {
+	--app-frame-background: rgb(var(--Green_Primary)); /*?*/
+	--app-frame-border: transparent; /* Outline */
+	--app-message-embed-secondary-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--background-accent: rgb(var(--IPrimary));
+	--background-base-low: rgb(var(--Primary));
+	--background-base-lower: rgb(var(--Primary));
+	--background-base-lowest: rgb(var(--Primary));
+
+	--background-brand: rgba(var(--Blue_Primary), var(--UI_Opacity_Solid)); /* Bot Tags */
+
+	--background-code: rgba(var(--Secondary), var(--UI_Opacity_Solid)); /* Does not affect code in files */
+	--background-code-addition: rgba(var(--Green_Primary), var(--UI_Opacity_Background));
+	--background-code-deletion: rgba(var(--Red_Primary), var(--UI_Opacity_Background));
+
+	--background-feedback-critical: rgba(var(--Red_Primary), var(--UI_Opacity_Hint));
+	--background-feedback-info: rgba(var(--Blue_Primary), var(--UI_Opacity_Hint));
+	--background-feedback-notification: rgba(var(--Red_Primary), var(--UI_Opacity_Solid)); /* Affects Pinned Notification */
+	--background-feedback-positive: rgba(var(--Green_Primary), var(--UI_Opacity_Hint));
+	--background-feedback-warning: rgba(var(--Yellow_Primary), var(--UI_Opacity_Hint));
+
+	--background-mod-muted: rgba(var(--Grey_Primary), var(--UI_Opacity_Background));
+	--background-mod-normal: rgba(var(--Tertiary), var(--UI_Opacity_Solid)); /* Affects Timestamps??? Also Title Bar Hover */
+	--background-mod-strong: rgba(var(--Grey_Tertiary), var(--UI_Opacity_Background)); /* Clan Tags */
+	--background-mod-subtle: rgba(var(--Tertiary), var(--UI_Opacity_Background)); /* Affects 50% of Hover Options, Server Folders Too */
+
+	--background-scrim: rgba(var(--IPrimary), var(--UI_Opacity_Hint)); /* Modal Background (Behind) */
+	--background-scrim-lightbox: rgba(var(--IPrimary), var(--UI_Opacity_Hint)); /* IMG Focus Background (Behind) */
+
+	--background-secondary-alt: transparent; /* Stream Preview */
+
+	--background-surface-high: rgba(var(--Primary), var(--UI_Opacity_Solid)); /* Affects some cards and tooltip backgrounds */
+	--background-surface-higher: rgba(var(--Primary), var(--UI_Opacity_Solid)); /* Some drop menus */
+	--background-surface-highest: rgb(var(--Primary)); /* Status speech bubbles */
+
+	/* Top of gradient used in notably voice chat */
+	--background-tile-gradient-pink-end: transparent;
+	--background-tile-gradient-pink-start: transparent;
+
+	--badge-background-brand: rgba(var(--Cyan_Primary), var(--UI_Opacity_Solid)); /* "NEW" background (server list)*/
+	--badge-background-default: rgba(var(--Cyan_Primary), var(--UI_Opacity_Solid)); /* Nearly the same thing */
+	--badge-expressive-background-default: rgba(var(--Cyan_Primary), var(--UI_Opacity_Solid)); /* "NEW" background */
+	--badge-expressive-text-default: var(--Text_White); /* "NEW" text */
+	--badge-notification-background: rgba(var(--Red_Primary), var(--UI_Opacity_Solid)); /* Mentions */
+	--badge-text-brand: var(--Text_White); /* Used in Ping Text */
+	--badge-text-default: var(--Text); /* Used with badge-background-default */
+
+	--bg-surface-raised: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--border-feedback-critical: rgba(var(--Red_Primary), var(--UI_Opacity_Solid)); /* Some rare |[Text] things*/
+	--border-focus: rgba(var(--Primary), var(--UI_Opacity_Floating)); /* Borders of drop down select */
+	--border-muted: rgba(var(--Secondary), var(--UI_Opacity_Floating)); /* General Button Borders, annoying since TSNDL has different border colors depending on the button's background color */
+	--border-normal: rgba(var(--Primary), var(--UI_Opacity_Floating)); /* General Modal Borders */
+	--border-strong: rgba(var(--ITertiary), var(--UI_Opacity_Floating)); /* Some different spacers in settings modal*/
+	--border-subtle: rgba(var(--Tertiary), var(--UI_Opacity_Floating)); /* Smaller details, spacers notably for the app frame or drop down menus */
+
+	--button-danger-background-disabled: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--button-outline-brand-background-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--button-outline-brand-border-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--button-outline-primary-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--card-background-default: transparent; /* Some text fields */
+	--card-primary-pressed-bg: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--card-secondary-bg: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--card-secondary-pressed-bg: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--channel-background-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--channel-icon: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--channel-text-area-placeholder: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--channels-default: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--channeltextarea-background: rgba(var(--ITertiary), var(--UI_Opacity_Floating)); /* Used as a spacer in payment modal??? */
+
+	--chart-brand: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-1: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-10: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-2: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-3: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-4: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-5: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-6: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-7: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-8: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-categorical-9: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chart-mono-1: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-1-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-2: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-2-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-3: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-3-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-4: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-4-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-5: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-5-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-6: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-6-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-7: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-mono-7-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chart-negative: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-neutral: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chart-positive: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chat-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chat-background-default: rgba(var(--Primary), var(--UI_Opacity_Hint)); /* The actual background used for the chat */
+	--chat-border: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chat-text-muted: rgba(var(--IPrimary), var(--UI_Opacity_Floating)); /* Timestamp next to message */
+
+	--checkbox-background-active: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--checkbox-background-default: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--checkbox-background-hover: rgba(var(--Primary), var(--UI_Opacity_Floating));
+
+	--checkbox-background-selected-default: rgba(var(--Blue_Primary), var(--UI_Opacity_Floating));
+	--checkbox-background-selected-hover: rgba(var(--Blue_Primary), var(--UI_Opacity_Floating));
+
+	--checkbox-border-active: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--checkbox-border-default: rgba(var(--Primary), var(--UI_Opacity_Background));
+	--checkbox-border-hover: rgba(var(--Primary), var(--UI_Opacity_Background));
+
+	--checkbox-border-selected-default: rgba(var(--Blue_Primary), var(--UI_Opacity_Background));
+	--checkbox-border-selected-hover: rgba(var(--Blue_Primary), var(--UI_Opacity_Background));
+	--checkbox-icon-active: var(--Text_White);
+
+	--chip-blurple-dark-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-blurple-dark-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-blurple-light-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-blurple-light-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-blurple-medium-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-blurple-medium-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chip-gray-dark-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-gray-dark-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-gray-light-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-gray-light-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-gray-medium-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-gray-medium-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chip-green-dark-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-green-dark-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-green-light-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-green-light-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-green-medium-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-green-medium-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chip-orange-dark-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-orange-dark-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-orange-light-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-orange-light-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-orange-medium-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-orange-medium-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chip-pink-dark-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-pink-dark-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-pink-light-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-pink-light-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-pink-medium-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-pink-medium-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chip-purple-dark-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-purple-dark-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-purple-light-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-purple-light-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-purple-medium-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-purple-medium-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chip-red-dark-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-red-dark-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-red-light-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-red-light-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-red-medium-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-red-medium-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--chip-yellow-dark-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-yellow-dark-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-yellow-light-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-yellow-light-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-yellow-medium-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--chip-yellow-medium-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--content-inventory-media-seekbar-container: rgba(var(--IText), var(--UI_Opacity_Solid));
+	--content-inventory-overlay-text-primary: var(--Text);
+	--content-inventory-overlay-text-secondary: var(--Header);
+
+	--context-menu-backdrop-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--control-brand-foreground: rgba(var(--Cyan_Primary), var(--UI_Opacity_Background)); /* Poll Border */
+	--control-brand-foreground-new: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	/* Save Changes & Some Nitro stuff button */
+	--control-connected-background-active: rgba(var(--Green_Primary), var(--UI_Opacity_Background));
+	--control-connected-background-default: rgba(var(--Green_Primary), var(--UI_Opacity_Floating));
+	--control-connected-background-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Floating));
+	--control-connected-border-active: rgba(var(--Green_Primary), var(--UI_Opacity_Floating));
+	--control-connected-border-default: rgba(var(--Green_Primary), var(--UI_Opacity_Background));
+	--control-connected-border-hover:rgba(var(--Green_Primary), var(--UI_Opacity_Background));
+	--control-connected-icon-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-connected-icon-default:rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-connected-icon-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-connected-text-active: var(--Text);
+	--control-connected-text-default: var(--Text);
+	--control-connected-text-hover: var(--Text);
+
+	--control-critical-primary-background-active: rgba(var(--Red_Primary), var(--UI_Opacity_Background));
+	--control-critical-primary-background-default: rgba(var(--Red_Primary), var(--UI_Opacity_Floating));
+	--control-critical-primary-background-hover: rgba(var(--Red_Primary), var(--UI_Opacity_Floating));
+	--control-critical-primary-border-active: rgba(var(--Red_Primary), var(--UI_Opacity_Floating));
+	--control-critical-primary-border-default: rgba(var(--Red_Primary), var(--UI_Opacity_Background));
+	--control-critical-primary-border-hover: rgba(var(--Red_Primary), var(--UI_Opacity_Background));
+	--control-critical-primary-icon-active: rgba(var(--Primary), var(--UI_Opacity_Solid));
+	--control-critical-primary-icon-default: rgba(var(--Primary), var(--UI_Opacity_Solid));
+	--control-critical-primary-icon-hover: rgba(var(--Primary), var(--UI_Opacity_Solid));
+	--control-critical-primary-text-active: rgba(var(--Text));
+	--control-critical-primary-text-default: rgba(var(--Text));
+	--control-critical-primary-text-hover: rgba(var(--Text));
+
+	--control-critical-secondary-background-active: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--control-critical-secondary-background-default: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--control-critical-secondary-background-hover: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--control-critical-secondary-border-active: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--control-critical-secondary-border-default:rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--control-critical-secondary-border-hover: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--control-critical-secondary-icon-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-critical-secondary-icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-critical-secondary-icon-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-critical-secondary-text-active: var(--Text_Red);
+	--control-critical-secondary-text-default: var(--Text_Red);
+	--control-critical-secondary-text-hover: var(--Text_Red);
+
+	/* Nitro shit */
+	--control-expressive-background-active: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--control-expressive-background-default: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--control-expressive-background-hover: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--control-expressive-border-active: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--control-expressive-border-default: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--control-expressive-border-hover: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--control-expressive-icon-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-expressive-icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-expressive-icon-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-expressive-text-active: var(--Text);
+	--control-expressive-text-default: var(--Text);
+	--control-expressive-text-hover: var(--Text);
+
+	/* (X) */
+	--control-icon-only-background-active: rgba(var(--Primary), var(--UI_Opacity_Background));
+	--control-icon-only-background-hover: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--control-icon-only-border-active: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--control-icon-only-border-hover: rgba(var(--Primary), var(--UI_Opacity_Background));
+	--control-icon-only-icon-active: var(--Text);
+	--control-icon-only-icon-default: var(--Text);
+	--control-icon-only-icon-hover: var(--Text);
+
+	/* Ven donate button?? */
+	--control-overlay-primary-background-active: rgba(var(--Primary), var(--UI_Opacity_Background));
+	--control-overlay-primary-background-default: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--control-overlay-primary-background-hover: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--control-overlay-primary-border-active: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--control-overlay-primary-border-default: rgba(var(--Primary), var(--UI_Opacity_Background));
+	--control-overlay-primary-border-hover: rgba(var(--Primary), var(--UI_Opacity_Background));
+	--control-overlay-primary-icon-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-overlay-primary-icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-overlay-primary-icon-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-overlay-primary-text-active: var(--Text);
+	--control-overlay-primary-text-default: var(--Text);
+	--control-overlay-primary-text-hover: var(--Text);
+
+	/* Affects very small (...) elements such as popup mini profile */
+	--control-overlay-secondary-background-active: rgba(var(--Primary), var(--UI_Opacity_Background));
+	--control-overlay-secondary-background-default: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--control-overlay-secondary-background-hover: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--control-overlay-secondary-border-active: rgba(var(--Primary), var(--UI_Opacity_Floating));
+	--control-overlay-secondary-border-default: rgba(var(--Primary), var(--UI_Opacity_Background));
+	--control-overlay-secondary-border-hover: rgba(var(--Primary), var(--UI_Opacity_Background));
+	--control-overlay-secondary-icon-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-overlay-secondary-icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-overlay-secondary-icon-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-overlay-secondary-text-active: var(--Text); /* In VC Username & Icon*/
+	--control-overlay-secondary-text-default: var(--Text);
+	--control-overlay-secondary-text-hover: var(--Text); /* In VC Username & Icon*/
+
+	/* Generic Buttons */
+	--control-primary-background-active: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--control-primary-background-default: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--control-primary-background-hover: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--control-primary-border-active: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--control-primary-border-default: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--control-primary-border-hover: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--control-primary-icon-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-primary-icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-primary-icon-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-primary-text-active: var(--IText);
+	--control-primary-text-default: var(--IText);
+	--control-primary-text-hover: var(--IText);
+
+	/* Generic Buttons part 2 */
+	--control-secondary-background-active: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--control-secondary-background-default: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--control-secondary-background-hover: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--control-secondary-border-active: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--control-secondary-border-default: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--control-secondary-border-hover: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--control-secondary-icon-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-secondary-icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-secondary-icon-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--control-secondary-text-active: var(--Text);
+	--control-secondary-text-default: var(--Text);
+	--control-secondary-text-hover: var(--Text);
+
+	--creator-revenue-icon-gradient-end: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--creator-revenue-icon-gradient-start: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--creator-revenue-info-box-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--creator-revenue-info-box-border: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--creator-revenue-locked-channel-icon: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--creator-revenue-progress-bar: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--datepicker-range-background-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--datepicker-range-background-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--embed-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--embed-background-alternate: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--experimental-avatar-embed-bg: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--expressive-gradient-blue-end: transparent; /* Some popup like the "Are you a human" */
+	--expressive-gradient-blue-start: transparent;
+	--expressive-gradient-green-end: rgba(var(--Purple_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-green-start: rgba(var(--Purple_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-nitro-green-end: transparent;
+	--expressive-gradient-nitro-green-start: transparent;
+	--expressive-gradient-nitro-pink-end: transparent;
+	--expressive-gradient-nitro-pink-start: transparent;
+	--expressive-gradient-pink-end: transparent; /* Some popups */
+	--expressive-gradient-pink-start: transparent;
+	--expressive-gradient-purple-end: transparent; /* Used in Setting Channel Status */
+	--expressive-gradient-purple-start: transparent;
+	--expressive-gradient-tenure-badge-bronze-start: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-diamond-end: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-diamond-start: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-emerald-end: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-emerald-start: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-gold-end: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-gold-start: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-opal-end: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-opal-start: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-platinum-end: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-platinum-start: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-ruby-end: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-ruby-start: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-silver-end: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--expressive-gradient-tenure-badge-silver-start: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--gradient-progress-pill-background: rgba(var(--Tertiary), var(--UI_Opacity_Solid)); /* Mic Test */
+
+	--guild-profile-banner-background-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--home-background: rgba(var(--Primary), var(--UI_Opacity_Solid)); /* Some elements in the quick settings bottom left of main view, notably discord quest */
+
+	/* Icons and sometimes border colors because ??? */
+	--icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-feedback-critical: rgba(var(--Red_Primary), var(--UI_Opacity_Solid)); /* Logout Icon */
+	--icon-feedback-info: rgba(var(--Blue_Primary), var(--UI_Opacity_Solid)); /* Border Color */
+	--icon-feedback-notification: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-feedback-positive: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /* Notably VC RTC Icon */
+	--icon-feedback-warning: rgba(var(--Yellow_Primary), var(--UI_Opacity_Solid)); /* Border Color */
+	--icon-invert: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-link: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-muted: rgba(var(--ITertiary), var(--UI_Opacity_Floating));
+	--icon-overlay-dark: rgba(var(--IPrimary), var(--UI_Opacity_Solid)); /* Event Icon on Server */
+	--icon-overlay-light: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-status-dnd: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-status-idle: rgba(var(--Orange_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-status-offline: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-status-online: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-strong: var(--Text); /* Active Icon */
+	--icon-subtle: rgba(var(--IPrimary), var(--UI_Opacity_Solid)); /* Really small "v" icons */
+	--icon-transparent: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-voice-connected: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-voice-disconnected: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--icon-voice-muted: rgba(var(--Red_Primary), var(--UI_Opacity_Solid));
+	--icon-voice-speaking: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	/* Notably Search Box */
+	--input-background-default: rgba(var(--Primary), var(--UI_Opacity_Solid));
+	--input-background-error-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--input-border-active: rgba(var(--Secondary), var(--UI_Opacity_Floating));
+	--input-border-default: rgba(var(--Secondary), var(--UI_Opacity_Background));
+	--input-border-error-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--input-border-hover: rgba(var(--Tertiary), var(--UI_Opacity_Floating));
+	--input-border-readonly: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--input-icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--input-placeholder-text-default: var(--Text_Grey);
+	--input-text-default: var(--Text);
+	--input-text-error-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--interactive-accent-background-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--interactive-accent-background-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--interactive-accent-background-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--interactive-accent-background-selected: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--interactive-background-active: rgba(var(--Grey_Primary), var(--UI_Opacity_Floating));
+	--interactive-background-hover: rgba(var(--Grey_Primary), var(--UI_Opacity_Background));
+	--interactive-background-selected: rgba(var(--Grey_Primary), var(--UI_Opacity_Background));
+	--interactive-icon-active: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--interactive-icon-default: var(--Text);
+	--interactive-icon-hover: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--interactive-muted: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--interactive-text-active: var(--Text);
+	--interactive-text-default: var(--Text);
+	--interactive-text-hover: var(--Text);
+
+	--logo-primary: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--mention-background: rgba(var(--Cyan_Primary), var(--UI_Opacity_Hint));
+	--mention-foreground: var(--Text_Cyan);
+
+	--message-automod-background-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--message-automod-background-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--message-background-hover: rgba(var(--Tertiary), var(--UI_Opacity_Background));
+	--message-highlight-background-default: rgba(var(--Blue_Primary), var(--UI_Opacity_Hint));
+	--message-highlight-background-hover: rgba(var(--Blue_Primary), var(--UI_Opacity_Hint));
+	--message-mentioned-background-default: rgba(var(--Yellow_Primary), var(--UI_Opacity_Hint));
+	--message-mentioned-background-hover: rgba(var(--Yellow_Primary), var(--UI_Opacity_Hint));
+
+	--mobile-background-scrim-opaque: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--mobile-expression-picker-background-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--mobile-guildbar-icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--mobile-text-heading-primary: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--modal-background: rgba(var(--Primary), var(--UI_Opacity_Solid));
+	--modal-footer-background: transparent;
+
+	--navigator-header-tint: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--notice-background-critical: rgba(var(--Red_Primary), var(--UI_Opacity_Background));
+	--notice-background-info: rgba(var(--Blue_Primary), var(--UI_Opacity_Background));
+	--notice-background-positive: rgba(var(--Green_Primary), var(--UI_Opacity_Background));
+	--notice-background-warning: rgba(var(--Yellow_Primary), var(--UI_Opacity_Solid));
+	--notice-text-critical: var(--Text); /*?*/
+	--notice-text-info: var(--Text);
+	--notice-text-positive: var(--Text);
+	--notice-text-warning: var(--Text);
+
+	--overlay-backdrop-lightbox: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--panel-bg: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--polls-normal-image-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--polls-victor-fill: rgba(var(--Green_Primary), var(--UI_Opacity_Background));
+	--polls-voted-fill: rgba(var(--Cyan_Primary), var(--UI_Opacity_Background));
+
+	--premium-nitro-pink-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--profile-gradient-note-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--profile-gradient-overlay: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--profile-gradient-overlay-synced-with-user-theme: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--profile-gradient-role-pill-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--profile-gradient-role-pill-border: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--profile-gradient-section-box: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--progressbar-indicator-background: rgba(var(--Blue_Primary), var(--UI_Opacity_Floating));
+	--progressbar-track-background: rgba(var(--ITertiary), var(--UI_Opacity_Hint));
+
+	--radio-background-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--radio-background-default: transparent;
+	--radio-background-hover: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--radio-background-selected-default: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--radio-background-selected-hover: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--radio-border-active: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--radio-border-default: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--radio-border-hover: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--radio-border-selected-default: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--radio-border-selected-hover: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--radio-foreground-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--radio-foreground-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--radio-foreground-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--radio-thumb-background-active: rgba(var(--Primary), var(--UI_Opacity_Solid));
+
+	--reaction-background-active: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--reaction-background-default: rgba(var(--IPrimary), var(--UI_Opacity_Hint));
+	--reaction-background-hover: rgba(var(--IPrimary), var(--UI_Opacity_Hint));
+	--reaction-background-reacted-default: rgba(var(--Cyan_Primary), var(--UI_Opacity_Hint));
+	--reaction-background-reacted-hover: rgba(var(--Cyan_Primary), var(--UI_Opacity_Hint));
+	--reaction-border-active: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--reaction-border-default: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--reaction-border-hover: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--reaction-border-reacted-default: rgba(var(--Cyan_Primary), var(--UI_Opacity_Background));
+	--reaction-text-active: var(--Text);
+	--reaction-text-default: var(--Text);
+	--reaction-text-hover: var(--Text);
+	--reaction-text-reacted-default: var(--Text);
+
+	--redesign-button-premium-primary-pink-for-gradient: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--redesign-button-premium-primary-pressed-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--redesign-button-premium-primary-purple-for-gradient: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--redesign-button-premium-primary-purple-for-gradient-2: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--redesign-button-tertiary-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--redesign-button-tertiary-pressed-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--redesign-button-tertiary-pressed-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--redesign-button-tertiary-text: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--scrollbar-auto-scrollbar-color-thumb: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--scrollbar-auto-scrollbar-color-track: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--scrollbar-auto-thumb: rgba(var(--Tertiary), var(--UI_Opacity_Solid)); /* Main Scroll Bar */
+	--scrollbar-auto-track: transparent;
+
+	--scrollbar-thin-thumb: transparent; /* Secondary Scroll Bars */
+	--scrollbar-thin-track: transparent;
+
+	--slider-track-background: rgba(var(--IPrimary), var(--UI_Opacity_Hint));
+
+	--spine-default: rgb(var(--IPrimary)); /* Can't be transparent due to overlap */
+
+	--spoiler-hidden-background: rgba(var(--IPrimary), var(--UI_Opacity_Floating));
+	--spoiler-hidden-background-hover: rgba(var(--IPrimary), var(--UI_Opacity_Background));
+	--spoiler-revealed-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--__spoiler-background-color--revealed: rgba(var(--Tertiary), var(--UI_Opacity_Solid)); /* I wanna know what discord smoked when they named this abomination, especially since the variable above doesn't seem used */
+
+	--status-danger: var(--Text_Red); /* Message logger red text for some reason */
+	--status-online: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--status-positive: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--status-positive-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--status-positive-text: var(--IText); /* Supposed to stay base color for some reason */
+	--status-speaking: rgba(var(--Pink_Primary), var(--UI_Opacity_Solid));
+	--status-warning: rgba(var(--Yellow_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--status-warning-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--status-warning-text: rgba(var(--Primary), var(--UI_Opacity_Solid));
+
+	--steam-review-text-mixed: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--steam-review-text-negative: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--steam-review-text-positive: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--switch-background-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-background-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-background-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-background-selected-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-background-selected-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-border-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-border-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-border-selected-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-border-selected-hover: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-thumb-background-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-thumb-background-selected-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-thumb-icon-active: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--switch-thumb-icon-default: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--text-brand: var(--Text_Blue);
+
+	--text-code: var(--Text_Blue);
+	--text-code-addition: var(--Text_Green);
+	--text-code-builtin: var(--Text_Orange);
+	--text-code-bullet: var(--Text_Yellow);
+	--text-code-comment: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--text-code-deletion: var(--Text_Red);
+	--text-code-keyword: var(--Header_Red);
+	--text-code-section: var(--Text_Blue);
+	--text-code-string: var(--Text_Cyan);
+	--text-code-tag: var(--Text_Green);
+	--text-code-title: var(--Text_Blue);
+	--text-code-variable: var(--Text_Blue);
+
+	--text-default: var(--Text);
+
+	--text-feedback-critical: var(--Header_Red);
+	--text-feedback-info: var(--Header_Blue);
+	--text-feedback-positive: var(--Header_Green);
+	--text-feedback-warning: var(--Header_Yellow);
+
+	--text-invert: var(--IText);
+	--text-link: var(--Text_Cyan); /* Not using SNDL's Link variable for consistency sake */
+	--text-muted: rgba(var(--ITertiary), var(--UI_Opacity_Floating));
+
+	--text-overlay-dark: var(--Text_Black);
+	--text-overlay-light: var(--Text_White);
+
+	--text-status-dnd: var(--Header_Red);
+	--text-status-idle: var(--Header_Yellow);
+	--text-status-offline: rgba(var(--Grey_Tertiary), var(--UI_Opacity_Solid)); /* Used in Offline Members for Guild Member Counts */
+	--text-status-online: var(--Header_Green);
+
+	--text-strong: var(--Header);
+	--text-subtle: var(--Text);
+
+	--text-voice-connected: var(--Header_Green);
+	--text-voice-disconnected: var(--Header_Red);
+	--text-voice-speaking: var(--Header_Green);
+
+	--textbox-markdown-syntax: rgba(var(--Grey_Tertiary), var(--UI_Opacity_Solid));
+	--thread-channel-spine: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+
+	--user-profile-activity-toolbar-background: rgba(var(--Green_Primary), var(--UI_Opacity_Solid)); /*?*/
+	--user-profile-background-hover: rgba(var(--Grey_Tertiary), var(--UI_Opacity_Hint)); /* Clan tag hover for some reason */
+	--user-profile-border: transparent;
+	--user-profile-note-background-focus: rgba(var(--Tertiary), var(--UI_Opacity_Background));
+	--user-profile-overlay-background: rgba(var(--Tertiary), var(--UI_Opacity_Background));
+	--user-profile-overlay-background-hover: rgba(var(--Tertiary), var(--UI_Opacity_Floating));
+	--user-profile-toolbar-background: rgba(var(--Primary), var(--UI_Opacity_Solid));
+	--user-profile-toolbar-border: rgba(var(--Primary), var(--UI_Opacity_Solid));
+
+	/* Annoying stinky variables that are just plain colors used in a bunch of places */
+	--brand-500: rgba(var(--Cyan_Primary), var(--UI_Opacity_Solid));/* Hover Mention */
+
+
+	/* Extras that get based off variables but we want to override with other stuff */
+	/* --divider-color: rgba(var(--Cyan_Primary), var(--UI_Opacity_Solid)); // "New" Message Line - This file is too low prio to have effect on what we want */
+}
+
+.theme-midnight {
+	/* THIS THEME IS EXPERIMENTAL AND DOES NOT ADHERE TO TSNDL'S GUIDELINES */
+	--background-accent: #000;
+	--background-base-low: #000;
+	--background-base-lower: #000;
+	--background-base-lowest: #000;
+
+	--text-default: rgba(var(--Ascellyan-Sun), 0.95);
+}

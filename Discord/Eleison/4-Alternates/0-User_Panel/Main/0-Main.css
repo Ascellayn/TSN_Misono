@@ -1,0 +1,44 @@
+div[class^="content_"] > div[class^="sidebar_"] > section[class^="panels_"] {
+	bottom: var(--UI_Margin);
+	height: 180px; max-width: var(--custom-guild-list-width);
+	border-radius: var(--UI_Border-Radius);
+
+	> [class^="container_"] {
+		height: unset;
+		padding: var(--UI_Padding);
+		flex-direction: column-reverse;
+
+		> [class^="container_"] {
+			border-radius: var(--UI_Border-Radius);
+		}
+
+		> [class^="accountPopoutButtonWrapper_"] {
+			border-radius: var(--UI_Border-Radius);
+		}
+
+		> [class^="buttons_"] {
+			flex-direction: column-reverse;
+			align-items: center;
+		}
+	}
+
+	> [class^="wrapper_"]:not(:empty) {
+		position: absolute; bottom: 0; left: 64px; z-index: 0; overflow: hidden;
+		background: rgba(var(--Primary), var(--UI_Opacity_Solid));
+		border-radius: var(--UI_Border-Radius);
+		padding: var(--UI_Padding);
+
+		backdrop-filter: blur(var(--Blur_Normal));
+	}
+}
+
+div[class^="content_"] > div[class^="sidebar_"]:has(section[class^="panels_"] > [class^="wrapper_"]:not(:empty)) ul.content_d125d2 { /* >:( */
+	padding-bottom: 160px;
+}
+
+
+
+/* Avoids large empty shit on channel list when no compactor or whatever */
+[class^="sidebarList_"] > nav[class^="container_"] {
+	padding-bottom: 0;
+}

@@ -1,0 +1,6 @@
+#app-mount > div:not([class])::after {
+	content: "[Misono Worshipper] Alert:\a${STRING_ALERT}";
+
+	background: rgba(var(--Yellow_Primary), var(--UI_Opacity_Floating));
+	border: var(--UI_Border-Size) solid rgba(var(--Yellow_Primary), var(--UI_Opacity_Background));
+}

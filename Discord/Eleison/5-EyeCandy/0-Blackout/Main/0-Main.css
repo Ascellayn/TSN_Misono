@@ -1,0 +1,103 @@
+[class^="notAppAsidePanel_"] > [class^="app_"] > [class^="container_"]::before {
+	position: absolute;
+	display: inline-block;
+	content: "";
+	background-image: url("https://misono.sirio-network.com/Ressource/Banner.png");
+	background-position: center; background-size: contain; background-repeat: no-repeat;
+
+	width: 50vw; max-width: 50vw;
+	height: auto; min-height: 10vh;
+} /* Misono Banner */
+
+
+[class^="notAppAsidePanel_"] > [class^="app_"] > [class^="container_"] {
+	/* Background */
+	display: flex; justify-content: center; align-items: center;
+	position: absolute; top: 0; left: 0;
+	width: 100vw; height: 100vh;
+
+	background-color: rgba(var(--Black_Tertiary), var(--UI_Opacity_Solid));
+	backdrop-filter: blur(var(--Blur_Heavy));
+	opacity: 1;
+
+	transition-property: opacity, backdrop-filter;
+	transition-duration: var(--Transition_XSlow);
+	transition-timing-function: var(--Curve_Slash);
+
+	/* Logging in Pill */
+	> [class^="content_"] {
+		display: flex; justify-content: center; align-items: center;
+		width: 10vw; min-width: fit-content;
+		margin: auto;
+		translate: 0 8rem;
+		
+		border-radius: var(--UI_Border-Radius);
+		border: rgba(var(--Black_Primary), var(--UI_Opacity_Hint)) solid var(--UI_Border-Size);
+		background: rgba(var(--Black_Primary), var(--UI_Opacity_Hint));
+
+		video,
+		> [class^="text_"] { display: none; }
+	}
+
+	> [class^="content_"]::before {
+		display: block;
+		content: "";
+		background-image: url("https://misono.sirio-network.com/Ressource/TSNWE/Loading_Light.webp");
+		background-position: center; background-size: contain; background-repeat: no-repeat;
+
+		width: 4rem; height: 4rem;
+	}
+
+	> [class^="content_"]::after {
+		display: block;
+		content: "Logging into Discord...";
+		color: var(--Text_White);
+
+		animation: Logging_Flash var(--Animation_XSlow) linear infinite;
+	}
+
+
+
+
+
+	/* Connectivity Issue */
+	> [class^="problems_"] {
+		padding-bottom: calc(var(--UI_Padding) * 4);
+		> div { display: none; }
+
+		transform: none;
+		transition: none;
+		animation: Problem_Slide var(--Animation_XTXSlow) var(--Curve_SlashBounce);
+	}
+	> [class^="problems_"]::before {
+		content: "⚠️ You may be having connectivity issues to Discord's Services.";
+		padding: var(--UI_Padding);
+
+		border: rgba(var(--Yellow_Primary), var(--UI_Opacity_Solid)) solid calc(var(--UI_Border-Size) / 2);
+		border-radius: var(--UI_Border-Radius);
+		opacity: 0.25;
+
+		color: var(--Text_Yellow);
+	}
+	> [class^="problems_"]::after {
+		content: "💫 Misono " var(--Misono-Branch) " v" var(--Misono-Version) " - {STRING_USERS} Users Online";
+		margin-top: 1rem;
+		opacity: 0.25;
+
+		color: var(--Text_Grey);
+	}
+}
+
+
+
+@keyframes Logging_Flash {
+	0% { color: var(--Text_White); }
+	50% { color: var(--Text_Grey); }
+	100% { color: var(--Text_White); }
+}
+
+@keyframes Problem_Slide {
+	0% { opacity: 0; translate: 0 8rem; }
+	75% { opacity: 0; translate: 0 8rem; }
+	100% { opacity: 1; translate: 0; }
+}

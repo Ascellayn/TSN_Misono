@@ -1,0 +1,8 @@
+.theme-darker {
+	body::before {
+		background-image: url("$(IMAGE)");
+	}
+	#app-mount::before {
+		background-image: url("$(WEATHER)");
+	}
+}

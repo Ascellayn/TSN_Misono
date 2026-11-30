@@ -1,0 +1,23 @@
+:root {
+	--radius-sm: var(--UI_Border-Radius);
+}
+
+[role="listitem"], [role="menu"], [role^="menuitem"],
+:not([class^="tabBar_"]) > [role="tab"]:not([class^="tabBarItem_"]),
+[role="option"] > div,
+[role="listbox"] > div > div,
+[class^="autocomplete_"],
+div[class^="buttons_"] > [class^="buttonsInner_"], /* Message Quick Actions*/
+[data-mana-component="modal"],
+[role="dialog"] > [class^="outer_"] > [class^="inner_"] /* Nitro profile themes fuck up everything */ 
+{
+	border-radius: var(--UI_Border-Radius) !important;
+}
+
+[role="menu"] {
+	padding: calc(var(--UI_Padding) / 2);
+}
+
+[class^="autocomplete_"] {
+	padding: var(--UI_Padding);
+}

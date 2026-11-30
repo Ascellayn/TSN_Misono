@@ -1,0 +1,20 @@
+div[class^="appAsidePanelWrapper_"] {
+	div[class^="notAppAsidePanel_"] > div[class^="app_"] {
+		transition-property: scale, filter !important;
+	}
+
+	div[class^="notAppAsidePanel_"]:not(:has(div[id^="popout_"], div[class^="carouselModal_"])):has(div[class^="layerContainer_"] div[aria-modal="true"]:hover) .app_a3002d { /* >:( */
+		filter: blur(var(--Blur_Heavy));
+	}
+	div[class^="notAppAsidePanel_"]:not(:has(div[id^="popout_"], div[class^="carouselModal_"])):has(div[class^="layerContainer_"] div[aria-modal="true"]) .app_a3002d { /* >:( */
+		filter: blur(var(--Blur_Normal));
+	}
+
+	/* Image Previewer */
+	div[class^="notAppAsidePanel_"]:has(div[class^="layerContainer_"] div[class^="carouselModal_"] div[class^="mediaArea_"]:hover) .app_a3002d { /* >:( */
+		filter: blur(var(--Blur_Heavy));
+	}
+	div[class^="notAppAsidePanel_"]:has(div[class^="layerContainer_"] div[class^="carouselModal_"] div[class^="mediaArea_"]) .app_a3002d { /* >:( */
+		filter: blur(var(--Blur_Normal));
+	}
+}
