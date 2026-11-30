@@ -2,14 +2,11 @@
 
 __pycache__
 *.pyc
+DEBUG.json
 
-Misono_Worshipper/Data
-Misono_Worshipper/Frontend
+Worshipper/Data
+Worshipper/Frontend
 
-Misono_Worshipper/Common/*
-Misono_Worshipper/App.tsna
-Misono_Worshipper/Config.json
-Misono_Worshipper/Logged.json
-Misono_Worshipper/Main.py
-
-Misono_CSS/Eleison
+Worshipper/Config.json
+Worshipper/Logged.json
+Worshipper/Launch.sh
