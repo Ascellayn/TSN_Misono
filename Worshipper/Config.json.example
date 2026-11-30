@@ -1,0 +1,12 @@
+{
+  "API": {
+    "Registration": true,
+    "UserCount": 0
+  },
+  "CSS": {
+    "Header": "/* Misono (CSS) \u00a9 The Sirio Network (2026) // TSN License 2.1 Strict\n Misono Worshipper \u00a9 The Sirio Network (2026) // All Rights Reserved\n\n Do not circumvent, modify, or redistribute this compiled Misono CSS file. Only modify the files provided on the GitHub Repository. */",
+    "Footer": "/* \nFROM ASCELLAYN,\nWITH LOVE \n*/",
+    "Welcome": "Message displayed when logging in.",
+    "Alert": "Message displayed after the welcome message."
+  }
+}

@@ -1,0 +1,14 @@
+{
+	"Name": "Misono Worshipper",
+	"Description": "... at long last the world was ready for it. Delivery Service for the Misono Dynamic CSS Discord Theme. Also know internally as the Misono Worshipping Server",
+	"Author": ["Ascellayn", "The Sirio Network"],
+	"Contributors": [],
+	"License": "Closed Source - All Rights Reserved",
+	"License_Year": "2026",
+	"Codename": "TSN_Misono",
+	"Branch": "Azure",
+	"Version": [2026,8,5],
+	"Version_Prefix": "",
+	"Version_Suffix": "_ClosedAlpha",
+	"TSNA": [6,1,0]
+}
